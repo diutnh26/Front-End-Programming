@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #fff9f2;
+  color: #2d2118;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  color: #543310;
+  line-height: 1.2;
+}
+
+/* =========== HEADER AND NAVIGATION =========== */
+
+.site-header {
+  display: inline-flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  padding: 10px 24px;
+  background-color: #ffffff;
+  border-bottom: 2px solid #eadbc8;
+  width: 100%;
+}
+
+.site-header a {
+  text-decoration: none;
+}
+
+.site-header img {
+  vertical-align: middle;
+  width: 50px;
+  height: 50px;
+}
+
+.site-header nav {
+  display: block;
+  margin-left: 32px;
+}
+
+.site-header nav a {
+  color: #543310;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  text-decoration: none;
+  margin-right: 15px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.site-header nav a:hover {
+  color: #281b10;
+  text-decoration: underline;
+}
+
+/* =========== HERO AND MENU =========== */
+
+main {
+  padding: 32px 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.hero {
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 4px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+#btn a {
+  text-decoration: none;
+  color: #ffffff;
+  height: 40px;
+  background-color: #543310;
+  padding: 12px 24px;
+  border-radius: 24px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+#btn a:hover {
+  background-color: #281b10;
+  text-decoration: underline;
+}
+
+
+#menu h2{
+    display: block;
+    font-size: 30px;
+    padding-top: 64px;
+}
+
+.menu-item {
+    margin-bottom: 16px;
+    padding: 10px 24px;
+    border: 1px solid #eadbc8;
+    border-radius: 12px;
+    background-color: #ffffff;
+    line-height: 1.2;
+}
+
+.menu-item h3 {
+    font-size: 20px;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.menu-item .description {
+    color: #6b5a4b;
+}
+
+.menu-item .price {
+    font-weight: bold;
+    color: #543310;
+}
+
+
+/* =========== FOOTER =========== */
+
+.site-footer {
+  text-align: center;
+  padding: 10px 24px;
+  background-color: #543310;
+  line-height: 0.5;
+}
+
+.site-footer p {
+  color: #ffffff;
+  font-size: 14px;
+  font-style: normal;
+}
+
+

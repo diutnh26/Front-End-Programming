@@ -4,11 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml"/>
+    <link rel="stylesheet" href="css/styles.css" />
     <title>Connected Coffee | Home</title>
   </head>
   <body>
-    <header>
-      <a href="index.html"> <img src="images/logo.svg" /> </a>
+    <header class="site-header">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Connected Coffee Logo" />
+      </a>
       <nav>
         <a href="index.html">Home</a>
         <a href="#menu">Menu</a>
@@ -16,11 +19,11 @@
         <a href="contact.html">Contact</a>
       </nav>
     </header>
-    <main>
+    <main class="site-main">
       <section class="hero">
         <h1>Connected Coffee</h1>
-        <p>Slow-brewed coffee for a connected community.</p>
-        <p><a href="#menu">View our menu</a></p>
+        <p class="hero-description">Slow-brewed coffee for a connected community.</p>
+        <p id="btn"><a href="#menu">View our menu</a></p>
       </section>
       <section id="menu">
         <h2>Featured drinks</h2>
@@ -43,7 +46,7 @@
         </div>
       </section>
     </main>
-    <footer>
+    <footer class="site-footer">
       <address>
         <p>12 Nguyen Hue, District 1, Ho Chi Minh City · Open 7:00–22:00</p>
       </address>

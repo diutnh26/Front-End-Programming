@@ -156,17 +156,16 @@ main {
 
 /* ========== FOOTER ========== */
 
-.site-footer{
-    padding: 8px;
+.site-footer {
+  padding: 8px;
   text-align: center;
-  background-color: #543310;  /* brown background */
-  color: #fff9f2;             /* cream text for enough contrast */
+  background-color: #543310; /* brown background */
+  color: #fff9f2; /* cream text for enough contrast */
 }
 
 .site-footer address {
   font-style: normal;
   margin-top: 10px;
-
 }
 
 .site-footer p {
