@@ -8,6 +8,7 @@ Lab practice repository for the Front-End Programming course. It keeps my lab wo
 | --- | --- | --- |
 | [Lab01](Lab01/) | Home page for Green Leaf Tea House: hero, tea list and visit information | Semantic HTML, CSS |
 | [Lab01-Connected-Coffee](Lab01-Connected-Coffee/) | Home page for Connected Coffee: sticky header, hero and featured drinks | Semantic HTML, CSS |
+| [Lab02](Lab02/) | Three-page Connected Coffee site: Home (hero, featured drinks), About (story timeline, guest feedback) and Contact (address, opening hours, embedded map, social links), sharing one header, footer and stylesheet | Semantic HTML, multi-page navigation, shared CSS |
 | [form-demo-class](form-demo-class/) | "Contact Us" form built in class | HTML forms, built-in validation |
 | [form-excercise](form-excercise/) | Student information form (in Vietnamese) | HTML forms, input patterns, form layout |
 
@@ -46,6 +47,12 @@ Front-End-Programming/
 ├── Lab01-Connected-Coffee/
 │   ├── CSS/
 │   ├── images/
+│   └── index.html
+├── Lab02/
+│   ├── css/
+│   ├── images/
+│   ├── about.html
+│   ├── contact.html
 │   └── index.html
 ├── form-demo-class/
 │   ├── index.html

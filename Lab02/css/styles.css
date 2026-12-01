@@ -6,7 +6,7 @@ body {
   margin: 0;
   background-color: #fff9f2;
   color: #2d2118;
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.6;
 }
 
@@ -128,6 +128,216 @@ main {
 .menu-item .price {
     font-weight: bold;
     color: #543310;
+}
+
+
+/* =========== SHARED PAGE SECTIONS (ABOUT & CONTACT) =========== */
+
+.about,
+.heading {
+  text-align: center;
+}
+
+.about h2,
+.heading h2 {
+  font-size: 40px;
+  margin-bottom: 4px;
+}
+
+.about > p,
+.heading p {
+  font-size: 20px;
+  color: #6b5a4b;
+  margin-top: 0;
+}
+
+.our-story,
+.feedbacks,
+.contact-call,
+.schedule,
+.map,
+.social-contact {
+  margin-top: 48px;
+}
+
+.our-story h2,
+.feedbacks h2,
+.contact-call h2,
+.schedule h2,
+.map h2,
+.social-contact h2 {
+  font-size: 30px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #eadbc8;
+}
+
+/* =========== ABOUT PAGE =========== */
+
+.about figure {
+  margin: 32px auto 0;
+  max-width: 500px;
+}
+
+.about figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #eadbc8;
+}
+
+.about figcaption {
+  margin-top: 8px;
+  font-size: 15px;
+  font-style: italic;
+  color: #6b5a4b;
+}
+
+.our-story ol {
+  padding-left: 24px;
+}
+
+.our-story li {
+  margin-bottom: 12px;
+  padding-left: 8px;
+}
+
+.our-story li::marker {
+  color: #543310;
+  font-weight: bold;
+}
+
+.our-story li strong {
+  color: #543310;
+}
+
+.feedback-box {
+  margin-bottom: 16px;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border: 1px solid #eadbc8;
+  border-left: 6px solid #543310;
+  border-radius: 12px;
+}
+
+.feedback-box h3 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.feedback-box .feedback-detail {
+  margin: 0 0 8px;
+  font-style: italic;
+}
+
+.feedback-box .feedback-detail::before {
+  content: "\201C  ";
+}
+
+.feedback-box .feedback-detail::after {
+  content: " \201D";
+}
+
+.feedback-box .author {
+  margin: 0;
+  text-align: right;
+  font-weight: bold;
+  color: #6b5a4b;
+}
+
+.feedback-box .author::before {
+  content: "\2014  ";
+}
+
+/* =========== CONTACT PAGE =========== */
+
+.contact-call,
+.schedule {
+  padding: 8px 24px 16px;
+  background-color: #ffffff;
+  border: 1px solid #eadbc8;
+  border-radius: 12px;
+  text-align: center; 
+}
+
+.contact-call h2,
+.schedule h2 {
+  margin-top: 16px;
+  text-align: left;
+
+}
+
+
+.contact-call address {
+  font-style: normal;
+}
+
+.contact-call p {
+  margin: 6px 0;
+  text-align: left;
+}
+
+.contact-call a,
+.social-contact a {
+  color: #543310;
+  font-weight: bold;
+}
+
+.contact-call a:hover,
+.social-contact a:hover {
+  color: #281b10;
+}
+
+.schedule div {
+  display: inline-block;
+  min-width: 240px;
+  margin: 0 40px 8px;
+  padding: 8px 16px;
+  background-color: #fff9f2;
+  border-radius: 8px;
+  text-align: center;
+}
+
+
+.schedule div p {
+  margin: 4px 0;
+}
+
+.schedule div p:last-child {
+  font-size: 20px;
+  color: #543310;
+}
+
+.map iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 320px;
+  border: 1px solid #eadbc8;
+  border-radius: 12px;
+}
+
+.social-contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+.social-contact li {
+  display: inline-block;
+  margin-right: 12px;
+}
+
+.social-contact a {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 2px solid #543310;
+  border-radius: 24px;
+  text-decoration: none;
+}
+
+.social-contact a:hover {
+  background-color: #543310;
+  color: #ffffff;
 }
 
 
