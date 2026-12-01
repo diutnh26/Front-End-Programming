@@ -31,6 +31,10 @@ h3 {
   top: 0;
 }
 
+.site-header a {
+  text-decoration: none;
+}
+
 .site-header img {
   vertical-align: middle;
 }
