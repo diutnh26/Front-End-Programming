@@ -222,7 +222,8 @@ main {
 .contact-call h2,
 .schedule h2,
 .map h2,
-.social-contact h2 {
+.social-contact h2,
+.video-intro h2 {
   font-size: 30px;
   padding-bottom: 8px;
   border-bottom: 2px solid #eadbc8;
@@ -248,6 +249,19 @@ main {
   font-size: 15px;
   font-style: italic;
   color: #6b5a4b;
+}
+
+.video-intro h2{
+  margin-top: 32px;
+}
+
+.video-intro video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #eadbc8;
 }
 
 .our-story ol {
