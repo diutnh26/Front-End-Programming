@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml"/>
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Connected Coffee | Home</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Connected Coffee Logo" />
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main class="site-main">
+      <section class="hero">
+        <h1>Connected Coffee</h1>
+        <p class="hero-description">Slow-brewed coffee for a connected community.</p>
+        <p id="btn"><a href="#menu">View our menu</a></p>
+      </section>
+      <section class="hero-desktop"> 
+        <img src="images/hero-desktop.webp" alt="A cup of coffee on a table" class="hero-image"/>
+      </section>
+      <section id="menu">
+        <h2>Featured drinks</h2>
+        <div class="menu-item">
+          <h3>Vietnamese Iced Coffee</h3>
+          <p class="description">
+            Strong robusta with condensed milk over ice.
+          </p>
+          <p class="price">35,000 VND</p>
+        </div>
+        <div class="menu-item">
+          <h3>Coconut Coffee</h3>
+          <p class="description">Espresso blended with creamy coconut.</p>
+          <p class="price">45,000 VND</p>
+        </div>
+        <div class="menu-item">
+          <h3>Caramel Latte</h3>
+          <p class="description">Silky milk, espresso and house caramel.</p>
+          <p class="price">50,000 VND</p>
+        </div>
+      </section>
+      <section class="menu-details" aria-labelledby="full-menu-title">
+        <h2 id="full-menu-title">Full menu</h2>
+        <table>
+          <caption>Drink prices (VND)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Drink</th>
+              <th scope="col">Regular</th>
+              <th scope="col">Large</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="menu-group">
+              <th scope="rowgroup" colspan="3">Coffee</th>
+            </tr>
+            <tr>
+              <th scope="row">Vietnamese Iced Coffee</th>
+              <td>35,000</td>
+              <td>45,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Coconut Coffee</th>
+              <td>45,000</td>
+              <td>55,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Caramel Latte</th>
+              <td>50,000</td>
+              <td>60,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Salted Coffee</th>
+              <td>40,000</td>
+              <td>50,000</td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr class="menu-group">
+              <th scope="rowgroup" colspan="3">Tea</th>
+            </tr>
+            <tr>
+              <th scope="row">Peach Lemongrass Tea</th>
+              <td>40,000</td>
+              <td>50,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Lotus Tea</th>
+              <td>35,000</td>
+              <td>45,000</td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr class="menu-group">
+              <th scope="rowgroup" colspan="3">Other drinks</th>
+            </tr>
+            <tr>
+              <th scope="row">Hot Chocolate</th>
+              <td>45,000</td>
+              <td>55,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Fresh Orange Juice</th>
+              <td>40,000</td>
+              <td>50,000</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">All prices include VAT.</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <address>
+        <p>12 Nguyen Hue, District 1, Ho Chi Minh City · Open 7:00–22:00</p>
+      </address>
+      <p>© 2026 Connected Coffee</p>
+    </footer>
+  </body>
+</html>
