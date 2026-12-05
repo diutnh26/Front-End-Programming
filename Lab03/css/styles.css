@@ -6,15 +6,15 @@ body {
   margin: 0;
   background-color: #fff9f2;
   color: #2d2118;
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.6;
+  font-family: "Century Gothic", CenturyGothic, AppleGothic, "Futura", sans-serif;
+  line-height: 1.5;
 }
 
 h1,
 h2,
 h3 {
   color: #543310;
-  line-height: 1.2;
+  line-height: 1.5;
 }
 
 /* =========== HEADER AND NAVIGATION =========== */
@@ -24,7 +24,7 @@ h3 {
   align-items: center;
   position: sticky;
   top: 0;
-  padding: 10px 24px;
+  padding: 8px 24px;
   background-color: #ffffff;
   border-bottom: 2px solid #eadbc8;
   width: 100%;
@@ -36,8 +36,8 @@ h3 {
 
 .site-header img {
   vertical-align: middle;
-  width: 50px;
-  height: 50px;
+  width: 60px;
+  height: 60px;
 }
 
 .site-header nav {
@@ -47,12 +47,10 @@ h3 {
 
 .site-header nav a {
   color: #543310;
-  font-family: Arial, sans-serif;
-  font-size: 18px;
+  font-size: 20px;
   text-decoration: none;
-  margin-right: 15px;
+  margin-right: 24px;
   font-weight: bold;
-  letter-spacing: 0.5px;
 }
 
 .site-header nav a:hover {
@@ -73,13 +71,14 @@ main {
 }
 
 .hero h1 {
-  font-size: 50px;
-  margin-bottom: 4px;
+  font-family: "impact", sans-serif;
+  font-size: 65px;
+  margin-bottom: -24px;
 }
 
 .hero p {
   font-size: 20px;
-  margin-bottom: 24px;
+  margin-bottom: 32px;
 }
 
 #btn a {
@@ -112,7 +111,8 @@ main {
 #menu h2{
     display: block;
     font-size: 30px;
-    padding-top: 32px;
+    padding-top: 24px;
+    border-bottom: 2px solid #eadbc8;
 }
 
 .menu-item {
@@ -144,7 +144,9 @@ main {
 
 .menu-details h2 {
   font-size: 30px;
-  padding-top: 32px;
+  padding-top: 24px;
+  border-bottom: 2px solid #eadbc8;
+  margin-bottom: 24px;
 }
 
 .menu-details table {
@@ -185,45 +187,51 @@ main {
 
 .menu-details tfoot td {
   color: #6b5a4b;
-  font-size: 14px;
+  font-size: 13px;
 }
 
 /* =========== SHARED PAGE SECTIONS (ABOUT & CONTACT) =========== */
 
-.about,
-.heading {
+.contact-header,
+.about-header {
   text-align: center;
 }
 
-.about h2,
-.heading h2 {
-  font-size: 40px;
-  margin-bottom: 4px;
+.contact-header h2,
+.about-header h2 {
+  font-family: "impact", sans-serif;
+  font-size: 48px;
+  margin-bottom: -4px;
 }
 
-.about > p,
-.heading p {
+.contact-header p,
+.about-header p {
   font-size: 20px;
   color: #6b5a4b;
   margin-top: 0;
 }
 
+
+.video-intro,
 .our-story,
 .feedbacks,
-.contact-call,
-.schedule,
+.reservation-form,
+.address,
+.opening-schedule,
 .map,
 .social-contact {
   margin-top: 48px;
 }
 
+
+.video-intro h2,
 .our-story h2,
 .feedbacks h2,
-.contact-call h2,
-.schedule h2,
+.reservation-form h2,
+.address h2,
+.opening-schedule h2,
 .map h2,
-.social-contact h2,
-.video-intro h2 {
+.social-contact h2 {
   font-size: 30px;
   padding-bottom: 8px;
   border-bottom: 2px solid #eadbc8;
@@ -231,28 +239,24 @@ main {
 
 /* =========== ABOUT PAGE =========== */
 
-.about figure {
+.about-header figure {
   margin: 32px auto 0;
-  max-width: 500px;
-}
-
-.about figure img {
-  display: block;
   width: 100%;
+}
+
+.about-header figure img {
+  display: block;
+  width: 80%;
+  margin: 0 auto;
   height: auto;
-  border-radius: 12px;
   border: 1px solid #eadbc8;
+  border-radius: 24px;
 }
 
-.about figcaption {
-  margin-top: 8px;
-  font-size: 15px;
-  font-style: italic;
+.about-header figcaption {
+  margin-top: 12px;
+  font-size: 18px;
   color: #6b5a4b;
-}
-
-.video-intro h2{
-  margin-top: 32px;
 }
 
 .video-intro video {
@@ -322,8 +326,9 @@ main {
 
 /* =========== CONTACT PAGE =========== */
 
-.contact-call,
-.schedule {
+.address,
+.opening-schedule,
+.reservation-form {
   padding: 8px 24px 16px;
   background-color: #ffffff;
   border: 1px solid #eadbc8;
@@ -331,35 +336,179 @@ main {
   text-align: center; 
 }
 
-.contact-call h2,
-.schedule h2 {
+.address h2,
+.opening-schedule h2,
+.reservation-form h2 {
   margin-top: 16px;
   text-align: left;
+  font-weight: bold;
+}
 
+.reservation-form{
+  text-align: left;
+}
+
+#form-hint {
+  font-size: 16px;
+  color: #6b5a4b;
+  margin-bottom: 16px;
+  margin-top: -8px;
+  padding-top: -8px;
+}
+
+.booking-form fieldset {
+  margin: 0 0 16px;
+  padding: 8px 24px;
+  border: 2px solid #e8cdab;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.booking-form legend {
+  font-size: 18px;
+  font-weight: bold;
+  color: #543310;
+  padding: 0 6px;
+}
+
+.booking-form fieldset label {
+  display: block;
+  margin: 8px 0 4px;
+  font-weight: bold;
+  color: #543310;
 }
 
 
-.contact-call address {
+.booking-form fieldset input[type="text"],
+.booking-form fieldset input[type="tel"],
+.booking-form fieldset input[type="email"],
+.booking-form fieldset input[type="date"],
+.booking-form fieldset input[type="time"],
+.booking-form fieldset input[type="number"],
+.booking-form fieldset select,
+.booking-form textarea {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d9c2a5;
+  border-radius: 8px;
+  background-color: #fff9f2;
+  color: #2d2118;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.booking-form fieldset input:not([type="radio"]):not([type="checkbox"]):focus,
+.booking-form fieldset select:focus,
+.booking-form textarea:focus {
+  outline: none;
+  border-color: #543310;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(84, 51, 16, 0.15);
+}
+
+#phone-hint {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #6b5a4b;
+  font-style: italic;
+}
+
+.booking-form fieldset input[type="radio"],
+.booking-form fieldset input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 8px 6px 8px 0;
+  vertical-align: middle;
+  accent-color: #543310;
+  cursor: pointer;
+}
+
+.booking-form fieldset input[type="radio"] + label,
+.booking-form fieldset input[type="checkbox"] + label {
+  display: inline-block;
+  margin: 0 32px 0 0;
+  font-weight: normal;
+  color: #2d2118;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+#form-notes {
+  display: block;
+  margin: 8px 0 6px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #543310;
+}
+
+.booking-form textarea {
+  min-height: 110px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.booking-form #confirm {
+  width: 18px;
+  height: 18px;
+  margin: 16px 8px 16px 0;
+  vertical-align: middle;
+  accent-color: #543310;
+  cursor: pointer;
+}
+
+.booking-form #confirm + #confirm-label {
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.booking-form button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #543310;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.booking-form button:hover {
+  border: 2px solid #281b10;
+  background-color: #ffffff;
+  color: #543310;
+}
+
+.booking-form button:focus-visible {
+  outline: 3px solid rgba(84, 51, 16, 0.35);
+  outline-offset: 2px;
+}
+
+.address address {
   font-style: normal;
 }
 
-.contact-call p {
+.address p {
   margin: 6px 0;
   text-align: left;
 }
 
-.contact-call a,
+.address a,
 .social-contact a {
   color: #543310;
   font-weight: bold;
 }
 
-.contact-call a:hover,
+.address a:hover,
 .social-contact a:hover {
   color: #281b10;
 }
 
-.schedule div {
+.opening-schedule div {
   display: inline-block;
   min-width: 240px;
   margin: 0 40px 8px;
@@ -370,11 +519,11 @@ main {
 }
 
 
-.schedule div p {
+.opening-schedule div p {
   margin: 4px 0;
 }
 
-.schedule div p:last-child {
+.opening-schedule div p:last-child {
   font-size: 20px;
   color: #543310;
 }
@@ -411,6 +560,104 @@ main {
   color: #ffffff;
 }
 
+
+/* =========== THANK YOU PAGE =========== */
+
+.thank-you {
+  padding: 24px 24px 32px;
+  background-color: #ffffff;
+  border: 1px solid #eadbc8;
+  border-radius: 24px;
+  text-align: center;
+}
+
+.thank-you h2 {
+  font-family: "impact", sans-serif;
+  font-size: 44px;
+  margin: 16px 0 -8px;
+}
+
+.thank-you p {
+  color: #6b5a4b;
+  margin: 12px 0;
+}
+
+.thank-you .thank-you-lead {
+  font-size: 20px;
+  color: #2d2118;
+}
+
+.next-steps,
+.booking-help {
+  margin-top: 48px;
+}
+
+.next-steps h2,
+.booking-help h2 {
+  font-size: 30px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #eadbc8;
+}
+
+.next-steps ol {
+  padding-left: 24px;
+}
+
+.next-steps li {
+  margin-bottom: 12px;
+  padding-left: 8px;
+}
+
+.next-steps li::marker {
+  color: #543310;
+  font-weight: bold;
+}
+
+.next-steps li strong,
+.booking-help a {
+  color: #543310;
+}
+
+.booking-help a {
+  font-weight: bold;
+}
+
+.booking-help a:hover {
+  color: #281b10;
+}
+
+.thank-you-actions {
+  margin: 40px 0 24px;
+  text-align: center;
+}
+
+.thank-you-actions a {
+  display: inline-block;
+  margin: 0 8px 12px;
+  padding: 12px 24px;
+  border: 2px solid #543310;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.thank-you-actions .btn-primary {
+  background-color: #543310;
+  color: #ffffff;
+}
+
+.thank-you-actions .btn-secondary {
+  background-color: #ffffff;
+  color: #543310;
+}
+
+.thank-you-actions a:hover {
+  background-color: #281b10;
+  border-color: #281b10;
+  color: #ffffff;
+  text-decoration: underline;
+}
 
 /* =========== FOOTER =========== */
 
