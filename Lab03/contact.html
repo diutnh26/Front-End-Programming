@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="images/favicon.svg" type="image/svg+xml"/>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/styles.css" />
     <title>Contact</title>
   </head>
@@ -24,6 +24,88 @@
         <h2>Contact us</h2>
         <p>Drop by for a cup, call us, or send us a message.</p>
       </section>
+      <section class="reservation-form">
+        <h2>Reserve a table</h2>
+        <p>
+          Fields marked <strong style="color: red"> * </strong> are required.
+        </p>
+        <form class="booking-form" action="thank-you.html" method="get">
+          <fieldset>
+            <legend>Your details</legend>
+            <label for="name"
+              >Full name <strong style="color: red"> * </strong></label
+            >
+            <input type="text" id="name" name="name" required />
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" />
+            <p id="phone-hint" class="hint">10 digits starting with 0, for example 0901234567.</p>
+
+            <label for="email"
+              >Email <strong style="color: red"> * </strong></label
+            >
+            <input type="email" id="email" name="email" required />
+          </fieldset>
+          <fieldset>
+            <legend>Your booking</legend>
+            <label for="date"
+              >Date <strong style="color: red"> * </strong></label
+            >
+            <input type="date" id="date" name="date" required />
+
+            <label for="time"
+              >Time <strong style="color: red"> * </strong></label
+            >
+            <input type="time" id="time" name="time" required />
+
+            <label for="guests"
+              >Number of guests <strong style="color: red"> * </strong></label
+            >
+            <input
+              type="number"
+              id="guests"
+              name="guests"
+              min="1"
+              max="20"
+              required
+            />
+
+            <label for="occasion">Occasion</label>
+            <select id="occasion" name="occasion">
+              <option value="">Select an occasion</option>
+              <option value="casual-visit">Casual Visit</option>
+              <option value="work-meeting">Work Meeting</option>
+              <option value="birthday">Birthday</option>
+              <option value="other">Other</option>
+            </select>
+          </fieldset>
+          <fieldset>
+            <legend>Seating <strong style="color: red"> * </strong></legend>
+            <input type="radio" id="indoor" name="seating" value="indoor" required />
+            <label for="indoor">Indoor</label>
+            <input type="radio" id="outdoor" name="seating" value="outdoor" required />
+            <label for="outdoor">Outdoor</label>
+            <input type="radio" id="quiet-zone" name="seating" value="quiet-zone" required />
+            <label for="quiet-zone">Quiet Zone</label>
+          </fieldset>
+          <fieldset>
+            <legend>Extras</legend>
+            <input type="checkbox" id="birthday-cake" name="extras" value="birthday-cake" />
+            <label for="birthday-cake">Birthday cake</label>
+            <input type="checkbox" id="high-chair" name="extras" value="high-chair" />
+            <label for="high-chair">High chair for a child</label>
+          </fieldset>
+          <fieldset>
+            <legend>Notes</legend>
+            <textarea name="notes" rows="4" cols="89"></textarea>
+          </fieldset>
+          <fieldset>
+            <input type="checkbox" id="confirm" name="confirm" required />
+            <label for="confirm">The café may call me about this booking. <strong style="color: red"> * </strong></label>
+          </fieldset>
+          <button type="submit">Reserve a table</button>
+        </form>
+      </section>
       <section class="contact-call">
         <h2>Find us</h2>
         <p>Connected Coffee</p>
@@ -33,9 +115,7 @@
         <p>Phone: <a href="tel:02838220000">028 3822 0000</a></p>
         <p>
           Email:
-          <a href="mailto:hello@connectedcoffee.vn"
-            >hello@connectedcoffee.vn</a
-          >
+          <a href="mailto:hello@connectedcoffee.vn">hello@connectedcoffee.vn</a>
         </p>
       </section>
       <section class="schedule">
