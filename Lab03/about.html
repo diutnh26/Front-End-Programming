@@ -37,9 +37,15 @@
       </section>
       <section class="video-intro">
         <h2>A minute in our café</h2>
-        <video controls>
+        <video controls poster="media/coffee-intro-poster.jpg">
           <source src="media/coffee-intro.mp4" type="video/mp4" />
-          <source src="media/coffee-intro.webm" type="video/webm" />
+          <track
+            src="media/coffee-intro.vtt"
+            kind="subtitles"
+            srclang="en"
+            label="English"
+            default
+          />
           Your browser does not support the video tag.
         </video>
       </section>
