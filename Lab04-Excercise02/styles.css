@@ -1,0 +1,160 @@
+/* Exercise 2: selectors
+   Follow the steps in the lab, one at a time.
+   TODO 1  Type selector and grouping
+   TODO 2  Class selector
+   TODO 3  Id selector
+   TODO 4  Descendant selector
+   TODO 5  Two classes on one element
+   TODO 6  Pseudo-classes for position
+   TODO 7  Attribute selectors
+
+   Theme follows Lab04 (css/styles.css):
+   font Century Gothic, light green background, plum text,
+   olivedrab borders, rounded white cards, dark olive buttons.
+*/
+
+/* Page setup */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 40px;
+  font-family: "Century Gothic", "Avenir", "Futura", sans-serif;
+  color: rgb(42, 8, 42);
+  background-color: rgb(252, 255, 245);
+  line-height: 1.5;
+}
+
+section {
+  margin-bottom: 28px;
+}
+
+/* Hero */
+h1,
+h2 {
+  color: rgb(118, 77, 118);
+  border-bottom: 2px solid rgb(118, 77, 118);
+}
+
+h1 {
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+nav {
+  margin-top: -12px;
+  font-style: normal;
+}
+
+.menu a {
+  margin-right: 16px;
+  color: rgb(118, 77, 118);
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: olivedrab;
+  text-decoration: underline;
+}
+
+/* Skills */
+.skills { 
+padding-left: 0;                 /* remove the list indent */ 
+list-style: none;               /* remove the bullets */ 
+}
+
+.skill { 
+margin: 4px 0; 
+padding: 4px 12px; 
+border-left: 4px solid #dde3ea; 
+}
+
+#skills {
+  line-height: 1.6;
+  padding-top: -12px;
+  padding-right: 24px;
+  padding-left: 24px;
+  background-color: #fff;
+  border: 2px solid olivedrab;
+  border-radius: 12px;
+}
+
+.skill.code {
+  border-left-color: olivedrab;
+}
+
+.skill.design {
+  border-left-color: rgb(118, 77, 118);
+}
+
+.skill:first-child {
+  font-weight: bold;
+}
+
+/* Hours */
+.hours {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+.col1 {
+  padding-left: 8px;
+}
+
+.col2 {
+  text-align: center;
+}
+
+
+.hours tr:nth-child(even) {
+  background-color: rgb(226, 240, 200);
+}
+
+/* Contact */
+label,
+input,
+button {
+  display: block;
+  margin-top: 8px;
+}
+
+input {
+  padding: 8px 12px;
+  border: 2px solid olivedrab;
+  border-radius: 12px;
+  font-family: inherit;
+  width: 100%;
+}
+
+input[required]{
+  border-left: 6px solid #b3261e;
+}
+
+
+button {
+  margin: 16px auto;
+  padding: 8px 42px;
+  background-color: rgb(44, 57, 18);
+  border: none;
+  border-radius: 24px;
+  font-size: 16px;
+  color: #fff;
+  font-family: inherit;
+  cursor: pointer;
+
+}
+
+button:hover {
+  background-color: rgb(71, 92, 30);
+}
+
+
+
+

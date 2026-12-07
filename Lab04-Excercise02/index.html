@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>02 Selectors | CSS Practice</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="hero">
+      <h1>Selector practice</h1>
+      <nav class="menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="https://github.com" target="_blank">GitHub</a>
+      </nav>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li class="skill code">HTML</li>
+        <li class="skill code">CSS</li>
+        <li class="skill code new">JavaScript</li>
+        <li class="skill design">Figma</li>
+        <li class="skill design">Colour and typography</li>
+        <li class="skill code new">Git and GitHub</li>
+      </ul>
+      <p class="note">Skills marked new are ones I am learning this term.</p>
+      <p>I practise every week with small projects.</p>
+    </section>
+
+    <section>
+      <h2>Courses this term</h2>
+      <table class="hours">
+        <tr>
+          <th class="col1">Course</th>
+          <th class="col2">Credits</th>
+        </tr>
+        <tr>
+          <td class="col1">Front-end Programming</td>
+          <td class="col2">3</td>
+        </tr>
+        <tr>
+          <td class="col1">Databases</td>
+          <td class="col2">3</td>
+        </tr>
+        <tr>
+          <td class="col1">Web Design</td>
+          <td class="col2">2</td>
+        </tr>
+        <tr>
+          <td class="col1">English for IT</td>
+          <td class="col2">2</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Contact me</h2>
+      <form>
+        <label for="email">Email</label>
+        <input id="email" type="email" required />
+        <label for="nick">Nickname</label>
+        <input id="nick" type="text" />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </body>
+</html>
