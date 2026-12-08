@@ -1,0 +1,82 @@
+/* Exercise 6: typography
+   Follow the steps in the lab, one at a time.
+   TODO 1  Font and line height
+   TODO 2  Line length
+   TODO 3  Heading sizes
+   TODO 4  Small labels
+   TODO 5  A larger, italic introduction
+   TODO 6  A tip box
+   TODO 7  List markers
+   TODO 8  Links
+*/
+
+body {
+  padding: 40px 24px;
+  font-family: "Century Gothic", "Avenir", "Futura", sans-serif;
+  color: #1b2430;
+  background-color: #eaece6;
+  line-height: 1.6;
+  width: 640px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 2.3rem;
+  line-height: 1.15;
+  color: #693669;
+  margin: 4px 0;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #556d25;
+  margin-top: 32px;
+  margin-bottom: 8px;
+}
+
+h2 + ul,
+h2 + ol {
+  margin-top: 0;
+}
+
+.eyebrow {
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #556d25;
+  margin-bottom: 0;
+}
+
+.meta {
+  font-size: 0.875rem;
+  color: #5b6675;
+  margin-top: 8px;
+}
+
+.intro {
+  font-size: 1.125rem;
+  /* 18px */
+  font-style: italic;
+  margin-bottom: 14px;
+}
+
+.intro + h2 {
+  margin-top: 0;
+}
+
+.tip {
+  margin: 24px 0;
+  padding: 12px 16px;
+  border-left: 4px solid #9d369d;
+  background-color: #ffffff;
+}
+
+.checklist {
+  list-style-type: square;
+}
+
+.related a {
+  color: #1e3a5f;
+  text-underline-offset: 4px;
+}
