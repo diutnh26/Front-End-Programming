@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>03 Cascade | CSS Practice</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>The cascade</h1>
+
+    <section class="test">
+      <h2>A. Specificity: which colour wins?</h2>
+      <p><strong id="intro" class="lead">Which colour am I?</strong></p>
+    </section>
+
+    <section class="test">
+      <h2>B. Order: same specificity</h2>
+      <p class="tag">Am I green or orange?</p>
+    </section>
+
+    <section class="test box">
+      <h2>C. Inheritance</h2>
+      <p>This text inherits the colour of the box.</p>
+      <a href="#">Does this link?</a>
+      <button type="button">Does this button use the page font?</button>
+    </section>
+
+    <!-- D. Debugging: expected a navy box with white heading, white text,
+       white link and an accent button with dark text -->
+    <section id="hire" class="hire">
+      <h2 class="hire-title">Open to internships</h2>
+      <p>
+        Summer 2027, front-end or UI roles. <a href="#hire">Download my CV</a>
+      </p>
+      <a class="btn btn-hire" href="#hire">Contact me</a>
+    </section>
+  </body>
+</html>

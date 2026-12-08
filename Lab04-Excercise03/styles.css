@@ -1,0 +1,120 @@
+/* Exercise 3: the cascade. Read before you change anything. */
+
+/* =========================================================
+   1. BASE: element selectors (general, apply to the whole page)
+   ========================================================= */
+body {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 40px;
+  font-family: "Century Gothic", "Avenir", "Futura", sans-serif;
+  background-color: #e3ebf6;
+}
+
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 54px;
+  font-weight: 800;
+  color: #f2a541;
+}
+
+/* Every link on the page */
+a {
+  color: #1e3a5f;
+}
+
+
+/* =========================================================
+   2. LAYOUT: shared card used by sections A, B, C
+   ========================================================= */
+.test {
+  margin-bottom: 24px;
+  padding: 12px 24px 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  line-height: 1.3;
+}
+
+
+/* =========================================================
+   3. SECTIONS (top-down, in the same order as the HTML)
+   ========================================================= */
+
+/* A. Three rules target the same strong element
+      (element -> class -> id) */
+strong {
+  color: #1f6fd1; /* blue */
+}
+
+.lead {
+  color: #2e7d32; /* green */
+}
+
+#intro {
+  color: #b3261e; /* red */
+}
+
+
+/* B. Same selector twice */
+.tag {
+  color: #2e7d32; /* green */
+}
+
+.tag {
+  color: #e67e22; /* orange */
+}
+
+
+/* C. Inheritance */
+.box {
+  color: #6a1b9a; /* purple */
+  border: 2px solid #6a1b9a;
+}
+
+button[type="button"]{
+  margin-left: 16px;
+}
+
+
+/* D. The "open to work" box (zoom in: box -> title -> link -> button) */
+.hire {
+  padding: 12px 24px 16px;
+  border-radius: 24px;
+  background-color: #1e3a5f;
+  line-height: 1.5;
+  color: #ffffff; /* white text for everything inside */
+  text-align: center;
+}
+
+
+
+/* The box title must be white */
+.hire-title {
+  color: #ffffff;
+}
+
+/* Links inside the box (except buttons) take the box's white */
+.hire a:not(.btn) {
+  color: inherit;
+}
+
+/* The base button */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 12px;
+  background-color: #142a45;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* The button inside the box uses the accent colour
+   (must come after .btn: same specificity, later wins) */
+.btn-hire {
+  background-color: #f2a541;
+  color: #1b2430;
+  border-radius: 24px;
+  padding: 8px 32px;
+  margin-bottom: 16px;
+}
