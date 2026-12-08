@@ -1,0 +1,84 @@
+/* Exercise 5: box-model
+   Follow the steps in the lab, one at a time.
+   TODO 1  Width and padding
+   TODO 2  Border and margin
+   TODO 3  box-sizing: border-box
+   TODO 4  Margins that collapse
+   TODO 5  inline-block
+   TODO 6  block and overflow
+*/
+
+body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: "Century Gothic", "Avenir", "Futura", sans-serif;
+  background-color: #f6f8fb;
+  color: #1b2430;
+}
+
+h1 {
+  font-size: 36px;
+  border-bottom: 2px solid #1e3a5f;
+}
+
+section {
+  margin-bottom: 42px;
+}
+
+.gap-a,
+.gap-b {
+  padding: 8px 12px;
+  background-color: #ffffff;
+  border: 1px dashed #8a96a6;
+}
+
+.gap-a {
+  margin-bottom: 32px;
+}
+
+.gap-b {
+  margin-top: 24px;
+}
+
+.tag {
+  padding: 8px 16px;
+  margin: 8px;
+  background-color: #f2a541;
+}
+
+.scroll {
+  padding: 0 16px;
+  border: 1px solid #dde3ea;
+  background-color: #ffffff;
+}
+
+.box {
+  width: 240px;
+  padding: 20px;
+  background-color: #e8eef5;
+  border: 8px solid #1e3a5f;
+  margin-bottom: 16px;
+}
+
+.border-box {
+  box-sizing: border-box;
+}
+
+.pill {
+  display: inline-block;
+  width: 140px;
+  border-radius: 28px;
+  text-align: center;
+}
+
+.block {
+  display: block;
+}
+
+.scroll {
+  /* … keep the lines you already have … */
+  max-height: 120px;
+  overflow-y: auto;
+  line-height: 1.5;
+}

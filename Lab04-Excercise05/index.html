@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05 Box Model | CSS Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>The box model</h1>
+
+  <section>
+    <h2>A. content-box or border-box?</h2>
+    <div class="box content-box">width: 240px<br>content-box</div>
+    <div class="box border-box">width: 240px<br>border-box</div>
+  </section>
+
+  <section>
+    <h2>B. Margins that collapse</h2>
+    <p class="gap-a">margin-bottom: 32px</p>
+    <p class="gap-b">margin-top: 24px</p>
+  </section>
+
+  <section>
+    <h2>C. Block, inline and inline-block</h2>
+    <p>
+      <span class="tag">inline</span>
+      <span class="tag">inline</span>
+      <span class="tag pill">inline-block</span>
+      <span class="tag pill">inline-block</span>
+    </p>
+    <span class="tag block">block</span>
+  </section>
+
+  <section>
+    <h2>D. Too much content</h2>
+    <div class="scroll">
+      <p>I started coding in 2024 with a small HTML page about my home town. It had one heading, three photos and a lot of bright colours.</p>
+      <p>In 2025 I joined the university web club, learned Git and built my first website with a team of four students.</p>
+      <p>Now I study front-end programming and build a new small project every month to practise what I learn.</p>
+    </div>
+  </section>
+</body>
+</html>
