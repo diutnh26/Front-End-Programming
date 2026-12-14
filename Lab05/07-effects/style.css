@@ -1,0 +1,125 @@
+/* Exercise 7: effects
+   Follow the steps in the lab, one at a time.
+   Step 1  Square photos with aspect-ratio
+   Step 2  A caption on top of the photo
+   Step 3  Black and white until the mouse comes
+   Step 4  A caption that slides in
+   Step 5  Dimming the other photos
+   Step 6  A shaped photo with clip-path
+*/
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: "Century Gothic", "Avenir", "Futura", sans-serif;
+  line-height: 1.5;
+  color: #2a082a;
+  background-color: #f3fbe3;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  text-transform: uppercase;
+  font-size: 42px;
+  text-align: center;
+  letter-spacing: 0.5px;
+  color: rgb(189, 120, 189);
+  line-height: 1.2;
+  margin-bottom: 48px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.gallery:has(figure:hover) figure:not(:hover) {
+  opacity: 0.5;
+}
+
+figure {
+  border: 2px solid #5f7a28;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: opacity 0.3s;
+}
+
+figure:hover figcaption {
+  translate: 0 0;
+}
+
+figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 24px 8px 8px;
+  text-align: center;
+  color: #ffffff;
+  background-image: linear-gradient(transparent, rgb(0 0 0 / 0.7));
+  translate: 0 100%;
+  transition: translate 0.3s;
+}
+
+img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+  filter: grayscale(1);
+  transition:
+    filter 0.4s,
+    scale 0.4s;
+}
+
+figure:hover img {
+  filter: none;
+  scale: 1.08;
+}
+
+/* clip the whole figure, so the caption keeps the same shape */
+.featured {
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  border-radius: 0;
+}
+
+.featured img {
+  border-radius: 0;
+}
+
+/* two columns on narrow screens */
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* touch screens have no mouse: show colour and captions */
+@media (hover: none) {
+  img {
+    filter: none;
+  }
+
+  figcaption {
+    translate: 0 0;
+  }
+
+  .gallery:has(figure:hover) figure:not(:hover) {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  figure,
+  figcaption,
+  img {
+    transition: none;
+  }
+}

@@ -1,0 +1,89 @@
+/* Exercise 3: faq
+   Follow the steps in the lab, one at a time.
+   Step 1  Removing the default triangle
+   Step 2  A plus sign with ::after
+   Step 3  Moving the sign to the right
+   Step 4  Turning + into × when open
+   Step 5  One selector for two states with :is()
+   Step 6  Dimming the other questions with :has()
+   Step 7  Opening smoothly
+*/
+
+:root {
+  interpolate-size: allow-keywords; /* animate to and from auto */
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: "Century Gothic", "Avenir", "Futura", sans-serif;
+  line-height: 1.5;
+  color: #2a082a;
+  background-color: #f3fbe3;
+}
+
+h1{
+  color: #803580;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+details {
+  margin-bottom: 8px;
+  border: 2px solid #6b8e23;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+details[open] > summary::after {
+  rotate: 45deg;
+}
+
+details:is([open], :hover) {
+  border-color: #1e3a5f;
+}
+
+details::details-content {
+  block-size: 0;
+  overflow: clip;
+  transition:
+    block-size 0.4s,
+    content-visibility 0.4s allow-discrete;
+}
+
+details[open]::details-content {
+  block-size: auto;
+}
+
+summary {
+  padding: 12px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  color: #a35d00;
+  transition: rotate 0.3s;
+}
+
+.answer p {
+  margin: 0;
+  padding: 0 16px 12px;
+}
+
+.faq:has(details[open]) details:not([open]) {
+  opacity: 0.6;
+}

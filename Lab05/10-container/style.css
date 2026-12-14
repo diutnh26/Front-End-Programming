@@ -1,0 +1,44 @@
+/* Exercise 10: container
+   Follow the steps in the lab, one at a time.
+   Step 1  Making the two areas containers
+   Step 2  Changing the card by the width of its container
+*/
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #2a082a;
+  background-color: #f3fbe3;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 24px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.pcard {
+  padding: 12px;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.pcard img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.pcard h3 {
+  margin: 8px 0 4px;
+}
+
+.pcard p {
+  margin: 0;
+}

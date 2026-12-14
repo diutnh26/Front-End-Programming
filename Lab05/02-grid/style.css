@@ -1,0 +1,59 @@
+/* Exercise 2: grid
+   Follow the steps in the lab, one at a time.
+   Step 1  A grid with three columns
+   Step 2  Space between cells
+   Step 3  Four columns with repeat()
+   Step 4  A photo across two columns
+   Step 5  A photo across two rows
+   Step 6  As many columns as fit
+*/
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: "Century Gothic", "Avenir", "Futura", sans-serif;
+  line-height: 1.5;
+  color: #8f348f;
+  background-color: #f3fbe3;
+}
+
+h1{
+  font-size: 36px;
+  text-align: center;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.gallery{
+  border: 1px solid #6b8e23;
+  padding: 18px;
+  background-color: #fff;
+  border-radius: 12px;
+  display: grid; 
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  grid-auto-flow: dense;          /* let later photos fill empty cells */
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;                  /* replaced in Step 5 */
+  object-fit: cover;              /* fill the box, crop if needed */
+  border-radius: 8px;                  
+}
+
+.wide{
+  grid-column: span 2;
+}
+
+.tall { 
+  grid-row: span 2; 
+}

@@ -1,0 +1,56 @@
+/* Exercise 9: subgrid
+   Follow the steps in the lab, one at a time.
+   Step 1  Each card as its own grid
+   Step 2  Sharing the rows with subgrid
+*/
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #2a082a;
+  background-color: #f3fbe3;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  padding: 12px;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3,
+.card p {
+  margin: 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid #2c3912;
+  border-radius: 8px;
+  background-color: #2c3912;
+  color: #ffffff;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}

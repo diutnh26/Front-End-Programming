@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minh Anh Tran | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="logo">Minh Anh</p>
+    <nav class="menu">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#faq">FAQ</a>
+      <label class="switch"><input type="checkbox" id="dark"> Dark</label>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="about">
+      <figure class="photo">
+        <img src="square.jpg" alt="My desk at home" width="600" height="600">
+        <figcaption>Where I build my websites.</figcaption>
+      </figure>
+      <div class="about-text">
+        <h1>Hi, I am Minh Anh</h1>
+        <p>I am a front-end student at UEF. I build simple, accessible websites and I am looking for an internship in <time datetime="2027-06">June 2027</time>.</p>
+        <ul class="skills">
+          <li>HTML</li><li>CSS</li><li>Flexbox</li><li>Grid</li><li>Git</li><li>Figma</li>
+        </ul>
+        <button class="btn" commandfor="contact" command="show-modal">Contact me</button>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="card">
+          <img src="photo1.jpg" alt="" loading="lazy" width="600" height="450">
+          <h3>Portfolio</h3>
+          <p>This website.</p>
+          <a class="btn btn-outline" href="#">View</a>
+        </article>
+        <article class="card">
+          <img src="photo2.jpg" alt="" loading="lazy" width="600" height="450">
+          <h3>Weather now</h3>
+          <p>A five-day forecast from a free weather API.</p>
+          <a class="btn btn-outline" href="#">View</a>
+        </article>
+        <article class="card">
+          <img src="photo3.jpg" alt="" loading="lazy" width="600" height="450">
+          <h3>To-do list</h3>
+          <p>Tasks saved in the browser.</p>
+          <a class="btn btn-outline" href="#">View</a>
+        </article>
+        <article class="card">
+          <img src="photo4.jpg" alt="" loading="lazy" width="600" height="450">
+          <h3>Coffee shop</h3>
+          <p>Connected Coffee, my class project.</p>
+          <a class="btn btn-outline" href="#">View</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Questions</h2>
+      <details name="faq" open>
+        <summary>When can you start?</summary>
+        <p>In June 2027, until the end of August.</p>
+      </details>
+      <details name="faq">
+        <summary>How many days a week?</summary>
+        <p>Four days. On Fridays I have classes.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Minh Anh Tran</p>
+    <p><a href="#about">Back to top</a></p>
+  </footer>
+
+  <dialog id="contact">
+    <h2>Contact me</h2>
+    <p>Email: minhanh@example.com<br>Phone: 0901 234 567</p>
+    <form method="dialog"><button class="btn">Close</button></form>
+  </dialog>
+</body>
+</html>
