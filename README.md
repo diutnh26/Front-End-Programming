@@ -16,8 +16,29 @@ Lab practice repository for the Front-End Programming course. It keeps my lab wo
 | [Lab04-Excercise04](Lab04-Excercise04/) | CSS Exercise 4: one colour written four ways, a caption on a semi-transparent layer, nested em and rem sizes, a viewport-wide banner | hex, rgb(), hsl(), named colours, transparency, em, rem, vw, ch |
 | [Lab04-Excercise05](Lab04-Excercise05/) | CSS Exercise 5: content-box and border-box side by side, collapsing margins, inline and block elements, a scrolling box | Box model, box-sizing, margin collapse, display, overflow |
 | [Lab04-Excercise06](Lab04-Excercise06/) | CSS Exercise 6: a blog post styled for readability, with a web font, lists, a tip quote and related links | Typography, Google Fonts, line length, list styling |
+| [Lab05](Lab05/) | CSS layout and advanced features: thirteen small exercises, listed in [Lab05 exercises](#lab05-exercises) | Flexbox, Grid, modern selectors, theming, transitions |
 | [form-demo-class](form-demo-class/) | "Contact Us" form built in class | HTML forms, built-in validation |
 | [form-excercise](form-excercise/) | Student information form (in Vietnamese) | HTML forms, input patterns, form layout |
+
+## Lab05 exercises
+
+Exercises 1–7 are completed. Exercises 8–13 currently contain the starter files (HTML and base styles), with the techniques listed for them still to be added.
+
+| Exercise | Description | Practices | Status |
+| --- | --- | --- | --- |
+| [01-flexbox](Lab05/01-flexbox/) | Profile page with a header menu, centred buttons and skill pills | Flexbox, `justify-content`, `gap`, `flex-wrap` | Done |
+| [02-grid](Lab05/02-grid/) | Photo gallery with wide and tall photos | Grid, `repeat()`, `auto-fit`, `minmax()`, spanning cells | Done |
+| [03-faq](Lab05/03-faq/) | FAQ accordion that opens one question at a time | `<details>`, `::after`, `:is()`, `:has()`, `::details-content` | Done |
+| [04-dialog](Lab05/04-dialog/) | Profile card with a contact dialog, no JavaScript | `<dialog>`, `::backdrop`, `min()`, `@starting-style` | Done |
+| [05-form](Lab05/05-form/) | Contact form with error messages and a custom checkbox | `:focus-within`, `:user-invalid`, `:has()`, CSS nesting | Done |
+| [06-theme](Lab05/06-theme/) | Profile card with a light and dark mode switch, no JavaScript | CSS variables, `color-mix()`, `clamp()`, `light-dark()` | Done |
+| [07-effects](Lab05/07-effects/) | Photo gallery with hover effects and a hexagon photo | `aspect-ratio`, `filter`, transitions, `clip-path`, media queries | Done |
+| [08-bento](Lab05/08-bento/) | Profile laid out as bento tiles | Grid with fixed rows, big and wide tiles | Starter |
+| [09-subgrid](Lab05/09-subgrid/) | Project cards with aligned content | `subgrid` | Starter |
+| [10-container](Lab05/10-container/) | A project card in a sidebar and in the main area | Container queries | Starter |
+| [11-scroll](Lab05/11-scroll/) | Photo carousel, reading progress bar and paragraphs that reveal | Scroll snap, scroll-driven animations | Starter |
+| [12-flip](Lab05/12-flip/) | Contact card that flips over | 3D transforms, `@keyframes` | Starter |
+| [13-portfolio](Lab05/13-portfolio/) | One-page portfolio with about, projects, FAQ and contact dialog | Combining the layouts and features above | Starter |
 
 ## Course topics
 
@@ -42,6 +63,8 @@ The projects are static pages, so there is nothing to install or build.
 2. Open the `index.html` file of any project folder in your browser.
 
 If you use VS Code, the Live Server extension reloads the page automatically as you edit.
+
+Lab05 uses recent HTML and CSS features, so view it in an up-to-date browser such as Chrome or Edge.
 
 ## Project structure
 
@@ -90,6 +113,20 @@ Front-End-Programming/
 ├── Lab04-Excercise06/
 │   ├── index.html
 │   └── style.css
+├── Lab05/
+│   ├── 01-flexbox/
+│   ├── 02-grid/
+│   ├── 03-faq/
+│   ├── 04-dialog/
+│   ├── 05-form/
+│   ├── 06-theme/
+│   ├── 07-effects/
+│   ├── 08-bento/
+│   ├── 09-subgrid/
+│   ├── 10-container/
+│   ├── 11-scroll/
+│   ├── 12-flip/
+│   └── 13-portfolio/
 ├── form-demo-class/
 │   ├── index.html
 │   └── style.css
