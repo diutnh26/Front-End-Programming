@@ -1,14 +1,61 @@
 /* Exercise 13: portfolio page
    The colours, fonts and boxes are ready.
    1. Add the LAYOUT where a comment says "LAYOUT:".
-   2. Add the advanced features listed in the lab (table in Exercise 13). */
+   2. Add the advanced features listed in the lab (table in Exercise 13).
+
+   Techniques used, by exercise:
+   01 flexbox    header, menu, skills, footer
+   02 grid       projects: as many columns as fit
+   03 faq        + / × sign, :is(), :has() dimming, smooth opening
+   04 dialog     blurred backdrop, min() width, sibling spacing, fade and zoom
+   05 form       :focus-visible rings, nesting
+   06 theme      variables, light-dark(), color-mix(), clamp(), dark switch
+   07 effects    aspect-ratio, grayscale until hover, dimming the other cards
+   08 bento      photo filling its cell with object-fit
+   09 subgrid    cards share rows, so titles and buttons line up
+   10 container  the About section reacts to the width of main
+   11 scroll     reading progress bar, cards revealed on scroll
+   12 flip       3D tilt on the photo, pulsing Contact button
+*/
+
+/* 06 theme: colours in variables, two themes with light-dark() ----- */
+:root {
+  color-scheme: light; /* the Dark switch changes it to dark */
+  interpolate-size: allow-keywords; /* 03: animate to and from auto */
+
+  --bg: light-dark(#f3fbe3, #161b0e);
+  --surface: light-dark(#ffffff, #222a16);
+  --text: light-dark(#2a082a, #f3fbe3);
+  --heading: light-dark(#764d76, #dcb8dc);
+  --accent: light-dark(#2c3912, #c3d891);
+  --on-accent: light-dark(#ffffff, #1b230b);
+  --border: light-dark(#6b8e23, #8fb339);
+  --ring: light-dark(#c3d891, #46571f);
+  --photo-ring: light-dark(#c9adc9, #5a3f5a);
+  --header: light-dark(#2c3912, #2c3912);
+  --footer: light-dark(#2a082a, #0d1008);
+}
+
+/* 06: a dark mode switch without JavaScript */
+:root:has(#dark:checked) {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* the menu links glide to their section */
+}
 
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Century Gothic", "Avenir", "Futura", sans-serif;
   line-height: 1.5;
-  color: #2a082a;
-  background-color: #f3fbe3;
+  color: var(--text);
+  background-color: var(--bg);
+  transition: background-color 0.3s, color 0.3s;
 }
 
 img {
@@ -17,117 +64,330 @@ img {
   height: auto;
 }
 
+h1,
+h2 {
+  color: var(--heading);
+  text-decoration: underline;
+}
+
+h2 {
+  font-size: 28px;
+  margin: 40px 0 20px;
+}
+
+/* 05: a visible ring for keyboard users */
+:is(a, button, summary, input):focus-visible {
+  outline: 2px solid var(--heading);
+  outline-offset: 3px;
+}
+
+/* 11 scroll: reading progress bar --------------------------------- */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  height: 6px;
+  background-color: var(--border);
+  box-shadow: 0 2px 6px rgb(44 57 18 / 0.4);
+  transform-origin: left;
+  scale: 0 1;
+}
+
 /* Header ------------------------------------------------------------ */
 .site-header {
   padding: 12px 24px;
-  background-color: #2c3912;
+  background-color: var(--header);
   /* LAYOUT: logo on the left, menu on the right, centred vertically */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .logo {
   margin: 0;
+  font-size: 20px;
   font-weight: bold;
   color: #ffffff;
+}
+
+.menu {
+  /* LAYOUT: 24px between the links */
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
 }
 
 .menu a {
   color: #ffffff;
   text-decoration: none;
-  /* LAYOUT: 24px between the links */
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+/* 06: the Dark switch, a custom checkbox */
+.switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  cursor: pointer;
+
+  & input {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    border: 2px solid #c3d891;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  & input:checked {
+    background-color: #764d76;
+    box-shadow: inset 0 0 0 3px #ffffff; /* a white ring inside */
+  }
+
+  & input:focus-visible {
+    outline-color: #ffffff;
+  }
 }
 
 main {
   max-width: 900px;
   margin: 0 auto;
   padding: 0 24px;
+  container-type: inline-size; /* 10: sections react to this width */
 }
 
 /* About ------------------------------------------------------------- */
 .about {
   padding: 32px 0;
   /* LAYOUT: the photo (240px) and the text side by side, 32px apart */
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 32px;
+  align-items: start;
+  perspective: 800px; /* 12: a 3D scene for the photo */
 }
 
 .photo {
   margin: 0;
   padding: 8px;
-  background-color: #ffffff;
-  border-radius: 12px;
+  background-color: var(--surface);
+  border: 4px solid var(--border);
+  border-radius: 24px;
+  outline: 6px solid var(--ring);
+  transition: transform 0.6s;
+
+  /* 12: tilt in 3D on hover */
+  &:hover {
+    transform: rotateY(-12deg) rotateX(4deg);
+  }
+
+  & img {
+    width: 100%;
+    aspect-ratio: 1; /* 07 */
+    object-fit: cover; /* 08 */
+    border: 5px solid var(--heading);
+    border-radius: 16px;
+  }
 }
 
 .photo figcaption {
   margin-top: 6px;
   font-size: 0.875rem;
-  color: #764d76;
+  text-align: center;
+  color: var(--heading);
 }
 
 .about h1 {
   margin-top: 0;
-  color: #764d76;
+  line-height: 1.1;
+  font-size: clamp(1.75rem, 1rem + 4cqi, 2.75rem); /* 06 + 10 */
+  color: var(--heading);
 }
 
 .skills {
   padding-left: 0;
   list-style: none;
   /* LAYOUT: pills in a row that wraps, 8px apart */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .skills li {
   padding: 4px 12px;
-  border: 1px solid #6b8e23;
+  border: 1px solid var(--border);
   border-radius: 999px;
-  background-color: #ffffff;
+  background-color: color-mix(in srgb, var(--ring) 25%, var(--surface)); /* 06 */
 }
 
 .btn {
   display: inline-block;
   padding: 10px 20px;
-  border: 2px solid #2c3912;
-  border-radius: 8px;
-  background-color: #2c3912;
-  color: #ffffff;
+  border: 2px solid var(--accent);
+  border-radius: 24px;
+  background-color: var(--accent);
+  color: var(--on-accent);
   font: inherit;
   text-decoration: none;
   cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+
+  &:hover {
+    background-color: color-mix(in srgb, var(--accent) 80%, var(--border));
+  }
 }
 
 .btn-outline {
   background-color: transparent;
-  color: #2c3912;
+  color: var(--accent);
+
+  &:hover {
+    background-color: var(--accent);
+    color: var(--on-accent);
+  }
+}
+
+/* 12: a pulsing Contact button */
+.about .btn {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* 10: stack the photo above the text when main is narrow */
+@container (max-width: 560px) {
+  .about {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .photo {
+    max-width: 240px;
+  }
+
+  .skills {
+    justify-content: center;
+  }
 }
 
 /* Projects ---------------------------------------------------------- */
 .projects {
   /* LAYOUT: a grid, columns at least 180px wide, as many as fit, 16px gaps */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
 }
 
 .card {
   padding: 12px;
-  background-color: #ffffff;
-  border-radius: 12px;
+  background-color: var(--surface);
+  border: 4px solid var(--border);
+  border-radius: 24px;
+  transition: opacity 0.3s;
   /* LAYOUT: a column; the button at the bottom, not stretched */
+  display: grid;
+  justify-items: start;
+  /* 09: each card takes 4 rows of .projects, so the titles,
+     texts and buttons line up across the cards */
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  row-gap: 8px;
 }
 
 .card img {
-  border-radius: 8px;
+  width: 100%;
+  aspect-ratio: 4 / 3; /* 07 */
+  object-fit: cover;
+  border-radius: 16px;
+  filter: grayscale(1); /* 07: black and white until the mouse comes */
+  transition: filter 0.4s;
+}
+
+.card:hover img {
+  filter: none;
 }
 
 .card h3 {
-  margin: 12px 0 4px;
+  margin: 4px 0 0;
+  color: var(--heading);
+}
+
+.card p {
+  margin: 0;
+}
+
+.card .btn {
+  align-self: end; /* the button sits at the bottom */
+}
+
+/* 07: dimming the other cards */
+.projects:has(.card:hover) .card:not(:hover) {
+  opacity: 0.6;
 }
 
 /* Questions --------------------------------------------------------- */
 details {
   margin-bottom: 8px;
-  border: 1px solid #6b8e23;
-  border-radius: 8px;
-  background-color: #ffffff;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  background-color: var(--surface);
+  transition: opacity 0.3s, border-color 0.3s;
+}
+
+/* 03: one selector for two states */
+details:is([open], :hover) {
+  border-color: var(--heading);
 }
 
 summary {
   padding: 12px 16px;
   font-weight: bold;
   cursor: pointer;
+  /* 03: remove the triangle, put a sign on the right */
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--heading);
+  transition: rotate 0.3s;
+}
+
+/* 03: + turns into × */
+details[open] > summary::after {
+  rotate: 45deg;
+}
+
+/* 03: opening smoothly */
+details::details-content {
+  block-size: 0;
+  overflow: clip;
+  transition:
+    block-size 0.4s,
+    content-visibility 0.4s allow-discrete;
+}
+
+details[open]::details-content {
+  block-size: auto;
 }
 
 details p {
@@ -135,13 +395,23 @@ details p {
   padding: 0 16px 12px;
 }
 
+/* 03: dimming the other questions */
+#faq:has(details[open]) details:not([open]) {
+  opacity: 0.6;
+}
+
 /* Footer ------------------------------------------------------------ */
 .site-footer {
   margin-top: 40px;
   padding: 8px 24px;
-  background-color: #2a082a;
+  background-color: var(--footer);
   color: #ffffff;
   /* LAYOUT: copyright on the left, link on the right */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .site-footer a {
@@ -150,11 +420,130 @@ details p {
 
 /* Dialog ------------------------------------------------------------ */
 dialog {
-  border: none;
-  border-radius: 12px;
-  padding: 24px 32px;
+  width: min(90vw, 400px); /* 04: fits every screen */
+  padding: 28px 24px;
+  text-align: center;
+  color: var(--text);
+  background-color: var(--surface);
+  border: 4px solid var(--border);
+  border-radius: 24px;
+  outline: 6px solid var(--ring);
+  box-shadow: 0 24px 48px rgb(0 0 0 / 0.3);
+  /* 04: fading and zooming in */
+  opacity: 0;
+  scale: 0.9;
+  transition:
+    opacity 0.3s,
+    scale 0.3s,
+    overlay 0.3s allow-discrete,
+    display 0.3s allow-discrete;
+}
+
+dialog[open] {
+  opacity: 1;
+  scale: 1;
+}
+
+@starting-style {
+  dialog[open] {
+    opacity: 0;
+    scale: 0.9;
+  }
 }
 
 dialog::backdrop {
   background-color: rgb(42 8 42 / 0.6);
+  backdrop-filter: blur(4px); /* 04 */
+}
+
+/* 04: spacing with the adjacent-sibling combinator */
+dialog > * {
+  margin: 0;
+}
+
+dialog > * + * {
+  margin-top: 12px;
+}
+
+/* 11 scroll: progress bar and revealing cards ---------------------- */
+@supports (animation-timeline: scroll()) {
+  body::before {
+    animation: grow linear both;
+    animation-timeline: scroll();
+  }
+
+  .card {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry;
+  }
+}
+
+@keyframes grow {
+  from {
+    scale: 0 1;
+  }
+  to {
+    scale: 1 1;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    scale: 0.9;
+    translate: 0 40px;
+  }
+}
+
+/* 12: a multi-step animation */
+@keyframes pulse {
+  0%,
+  100% {
+    scale: 1;
+  }
+  50% {
+    scale: 1.05;
+  }
+}
+
+/* Small screens ----------------------------------------------------- */
+@media (max-width: 600px) {
+  .site-header {
+    justify-content: center;
+  }
+
+  .site-footer {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* 07: touch screens have no mouse, so show the colours */
+@media (hover: none) {
+  .card img {
+    filter: none;
+  }
+
+  .projects:has(.card:hover) .card:not(:hover) {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after,
+  ::details-content {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  body::before {
+    display: none;
+  }
 }
