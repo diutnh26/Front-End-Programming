@@ -22,23 +22,23 @@ Lab practice repository for the Front-End Programming course. It keeps my lab wo
 
 ## Lab05 exercises
 
-Exercises 1–7 are completed. Exercises 8–13 currently contain the starter files (HTML and base styles), with the techniques listed for them still to be added.
+All thirteen exercises are completed. None of them use JavaScript: every interaction is done with HTML and CSS.
 
-| Exercise | Description | Practices | Status |
-| --- | --- | --- | --- |
-| [01-flexbox](Lab05/01-flexbox/) | Profile page with a header menu, centred buttons and skill pills | Flexbox, `justify-content`, `gap`, `flex-wrap` | Done |
-| [02-grid](Lab05/02-grid/) | Photo gallery with wide and tall photos | Grid, `repeat()`, `auto-fit`, `minmax()`, spanning cells | Done |
-| [03-faq](Lab05/03-faq/) | FAQ accordion that opens one question at a time | `<details>`, `::after`, `:is()`, `:has()`, `::details-content` | Done |
-| [04-dialog](Lab05/04-dialog/) | Profile card with a contact dialog, no JavaScript | `<dialog>`, `::backdrop`, `min()`, `@starting-style` | Done |
-| [05-form](Lab05/05-form/) | Contact form with error messages and a custom checkbox | `:focus-within`, `:user-invalid`, `:has()`, CSS nesting | Done |
-| [06-theme](Lab05/06-theme/) | Profile card with a light and dark mode switch, no JavaScript | CSS variables, `color-mix()`, `clamp()`, `light-dark()` | Done |
-| [07-effects](Lab05/07-effects/) | Photo gallery with hover effects and a hexagon photo | `aspect-ratio`, `filter`, transitions, `clip-path`, media queries | Done |
-| [08-bento](Lab05/08-bento/) | Profile laid out as bento tiles | Grid with fixed rows, big and wide tiles | Starter |
-| [09-subgrid](Lab05/09-subgrid/) | Project cards with aligned content | `subgrid` | Starter |
-| [10-container](Lab05/10-container/) | A project card in a sidebar and in the main area | Container queries | Starter |
-| [11-scroll](Lab05/11-scroll/) | Photo carousel, reading progress bar and paragraphs that reveal | Scroll snap, scroll-driven animations | Starter |
-| [12-flip](Lab05/12-flip/) | Contact card that flips over | 3D transforms, `@keyframes` | Starter |
-| [13-portfolio](Lab05/13-portfolio/) | One-page portfolio with about, projects, FAQ and contact dialog | Combining the layouts and features above | Starter |
+| Exercise | Description | Practices |
+| --- | --- | --- |
+| [01-flexbox](Lab05/01-flexbox/) | Profile page with a header menu, centred buttons and skill pills | Flexbox, `justify-content`, `gap`, `flex-wrap` |
+| [02-grid](Lab05/02-grid/) | Photo gallery with wide and tall photos | Grid, `repeat()`, `auto-fit`, `minmax()`, spanning cells |
+| [03-faq](Lab05/03-faq/) | FAQ accordion that opens one question at a time | `<details>`, `::after`, `:is()`, `:has()`, `::details-content` |
+| [04-dialog](Lab05/04-dialog/) | Profile card with a contact dialog | `<dialog>`, `::backdrop`, `min()`, `@starting-style` |
+| [05-form](Lab05/05-form/) | Contact form with error messages and a custom checkbox | `:focus-within`, `:user-invalid`, `:has()`, CSS nesting |
+| [06-theme](Lab05/06-theme/) | Profile card with a light and dark mode switch | CSS variables, `color-mix()`, `clamp()`, `light-dark()` |
+| [07-effects](Lab05/07-effects/) | Photo gallery with hover effects and a hexagon photo | `aspect-ratio`, `filter`, transitions, `clip-path`, media queries |
+| [08-bento](Lab05/08-bento/) | Profile laid out as bento tiles: about, skills, stats, a large photo and a full-width quote; two columns on small screens | `grid-auto-rows`, `span`, `grid-auto-flow: dense`, `object-fit` |
+| [09-subgrid](Lab05/09-subgrid/) | Three project cards whose photos, titles, texts and buttons line up across cards | `grid-template-rows: subgrid`, `grid-row: span` |
+| [10-container](Lab05/10-container/) | The same project card in a narrow sidebar and in the wide main area, switching to a side-by-side layout when it has room | `container-type`, `@container`, `cqi` units |
+| [11-scroll](Lab05/11-scroll/) | Photo carousel that snaps, a reading progress bar and paragraphs that fade in as they scroll into view | `scroll-snap-type`, `animation-timeline: scroll()` and `view()`, `animation-range` |
+| [12-flip](Lab05/12-flip/) | Contact card that flips over on hover or keyboard focus, with a pulsing badge | `perspective`, `transform-style: preserve-3d`, `backface-visibility`, `@keyframes` |
+| [13-portfolio](Lab05/13-portfolio/) | One-page portfolio: header menu with a dark mode switch, about section, project cards, FAQ and contact dialog | Combines exercises 01–12; respects `prefers-reduced-motion` |
 
 ## Course topics
 
