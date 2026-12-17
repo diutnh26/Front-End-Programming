@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ – Hiệu sách Đèn Lồng</title>
+    <meta name="description" content="Liên hệ Hiệu sách Đèn Lồng: gửi tin nhắn, giờ mở cửa và đường đến cửa hàng tại 12 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh.">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&amp;subset=vietnamese&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <!-- Top bar -->
+    <header class="topbar">
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="" width="28" height="28">
+            Hiệu sách Đèn Lồng
+        </a>
+        <a class="topbar-phone" href="tel:+842838221234">028 3822 1234</a>
+    </header>
+
+    <div class="layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <a class="btn" href="visit.html">Ghé cửa hàng</a>
+            <nav class="menu" aria-label="Menu chính">
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="books.html">Sách</a></li>
+                    <li><a class="active" href="visit.html" aria-current="page">Liên hệ</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-info">
+                <p><strong>Giờ mở cửa</strong><br>Thứ Ba đến Chủ nhật<br>từ 8:00</p>
+                <address>12 Nguyễn Huệ, Quận 1<br>TP. Hồ Chí Minh</address>
+                <p>© 2026 Hiệu sách Đèn Lồng<br>Website thực hành môn Lập trình Front-end</p>
+            </div>
+        </aside>
+
+        <!-- Main content -->
+        <main class="content">
+            <h1 class="page-title">Liên hệ</h1>
+
+            <div class="two-cols">
+                <section class="panel">
+                    <div class="panel-head">
+                        <h2>Gửi tin nhắn cho chúng tôi</h2>
+                    </div>
+                    <form action="#" method="post">
+                        <div class="field">
+                            <label for="name">Họ và tên <span class="req" aria-hidden="true">*</span></label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="ban@example.com" autocomplete="email" required>
+                        </div>
+                        <div class="field">
+                            <label for="phone">Số điện thoại</label>
+                            <input type="tel" id="phone" name="phone" placeholder="0901234567" pattern="0[0-9]{9}"
+                                title="10 chữ số, bắt đầu bằng 0" autocomplete="tel">
+                        </div>
+                        <div class="field">
+                            <label for="topic">Bạn cần</label>
+                            <select id="topic" name="topic">
+                                <option>hỏi về một cuốn sách</option>
+                                <option>bán sách cũ</option>
+                                <option>đặt chỗ phòng đọc</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="message">Nội dung <span class="req" aria-hidden="true">*</span></label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <div class="check">
+                            <input type="checkbox" id="agree" name="agree" required>
+                            <label for="agree">Tôi đồng ý nhận phản hồi qua email.</label>
+                        </div>
+                        <button class="btn" type="submit">Gửi tin nhắn</button>
+                    </form>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-head">
+                        <h2>Giờ mở cửa</h2>
+                    </div>
+                    <table class="hours-table">
+                        <tbody>
+                            <tr>
+                                <th scope="row">Thứ Hai</th>
+                                <td>Nghỉ</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Thứ Ba – Thứ Sáu</th>
+                                <td>8:00 – 21:00</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Thứ Bảy – Chủ nhật</th>
+                                <td>8:00 – 22:00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <figure class="photo">
+                        <img src="images/corner.jpg" alt="Ghế bành và bàn nhỏ cạnh cửa sổ" width="900" height="600">
+                        <figcaption>Góc đọc sách trên tầng một.</figcaption>
+                    </figure>
+                </section>
+            </div>
+
+            <section class="panel">
+                <div class="panel-head">
+                    <h2>Đường đến cửa hàng</h2>
+                </div>
+                <address class="map-address">
+                    12 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh<br>
+                    Điện thoại: <a href="tel:+842838221234">028 3822 1234</a>
+                </address>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.4987634935214!2d106.70268757524758!3d10.77305965925549!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f46aeca27d1%3A0xd710dccbaef9c5b1!2zMTIgTmd1ecOqzINuIEh1w6rMoywgU8OgaSBHw7JuLCBI4buTIENow60gTWluaCA3MTMxNiwgVmlldG5hbQ!5e0!3m2!1sen!2s!4v1797501023508!5m2!1sen!2s" width="1180" height="320" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </section>
+        </main>
+    </div>
+
+    <!-- Round buttons -->
+    <div class="float-btns">
+        <a href="#top" aria-label="Lên đầu trang">↑</a>
+        <a href="tel:+842838221234" aria-label="Gọi cửa hàng">☎</a>
+    </div>
+</body>
+</html>

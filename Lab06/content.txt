@@ -1,0 +1,147 @@
+HIỆU SÁCH ĐÈN LỒNG – TEXT AND IMAGES FOR THE THREE PAGES
+Copy the text from here so you do not need to type it. You choose the HTML elements.
+
+============================================================
+TOP BAR AND SIDEBAR (the same on all pages)
+============================================================
+Top bar: logo images/logo.svg + Hiệu sách Đèn Lồng (link to index.html); on the right: 028 3822 1234 (tel: link)
+Sidebar button: Ghé cửa hàng (link to visit.html)
+Sidebar menu: Trang chủ | Sách | Liên hệ
+Sidebar bottom:
+Giờ mở cửa / Thứ Ba đến Chủ nhật / từ 8:00
+(address) 12 Nguyễn Huệ, Quận 1 / TP. Hồ Chí Minh
+© 2026 Hiệu sách Đèn Lồng / Website thực hành môn Lập trình Front-end
+
+============================================================
+HOME PAGE (index.html)
+============================================================
+# Hiệu sách Đèn Lồng
+Sách cũ và phòng đọc yên tĩnh giữa lòng Sài Gòn
+[image: images/banner.jpg | alt: 'Kệ sách nhiều màu sắc']
+## Tin tức - Sự kiện
+[link: Xem tiếp ›]
+[image: images/news1.jpg | alt: '']
+16/12/2026
+### Bốn mươi đầu sách mới về dịp cuối năm
+[image: images/news2.jpg | alt: '']
+12/12/2026
+### Phòng đọc mở đến 22:00 vào cuối tuần
+[image: images/news3.jpg | alt: '']
+05/12/2026
+### Ngày đổi sách: mang hai cuốn, nhận một cuốn miễn phí
+[image: images/news4.jpg | alt: '']
+28/11/2026
+### Đêm thơ cùng tác giả Bùi Mai ngày 23 tháng 1
+## Sách chọn tháng này
+[link: Xem tiếp ›]
+[image: images/cover1.jpg | alt: 'Bìa sách Dòng sông lặng']
+### Dòng sông lặng
+Phạm Lan
+95.000 ₫
+[image: images/cover2.jpg | alt: 'Bìa sách Cà phê lúc bình minh']
+### Cà phê lúc bình minh
+Trần Minh
+70.000 ₫
+[image: images/cover3.jpg | alt: 'Bìa sách Thuyền giấy']
+### Thuyền giấy
+Nguyễn An
+60.000 ₫
+[image: images/cover4.jpg | alt: 'Bìa sách Bản đồ những điều nhỏ bé']
+### Bản đồ những điều nhỏ bé
+Lê Hoa
+120.000 ₫
+## Hướng dẫn
+[link: Xem tiếp ›]
+- Hướng dẫn bán sách cũ cho cửa hàng 20/11/2026
+- Hướng dẫn đặt chỗ phòng đọc 02/10/2026
+- Nội quy phòng đọc 15/09/2026
+## Sắp diễn ra
+[link: Xem tiếp ›]
+- Câu lạc bộ đọc: Dòng sông lặng 09/01/2027
+- Ngày đổi sách 16/01/2027
+- Đêm thơ cùng tác giả Bùi Mai 23/01/2027
+
+============================================================
+BOOKS PAGE (books.html)
+============================================================
+# Sách trên kệ
+## Sách mới về
+[image: images/cover1.jpg | alt: 'Bìa sách Dòng sông lặng']
+### Dòng sông lặng
+Phạm Lan
+95.000 ₫
+[image: images/cover2.jpg | alt: 'Bìa sách Cà phê lúc bình minh']
+### Cà phê lúc bình minh
+Trần Minh
+70.000 ₫
+[image: images/cover3.jpg | alt: 'Bìa sách Thuyền giấy']
+### Thuyền giấy
+Nguyễn An
+60.000 ₫
+[image: images/cover4.jpg | alt: 'Bìa sách Bản đồ những điều nhỏ bé']
+### Bản đồ những điều nhỏ bé
+Lê Hoa
+120.000 ₫
+[image: images/cover5.jpg | alt: 'Bìa sách Mưa trên phố Lê Lợi']
+### Mưa trên phố Lê Lợi
+Võ Bảo
+85.000 ₫
+[image: images/cover6.jpg | alt: 'Bìa sách Chiếc đèn lồng cuối cùng']
+### Chiếc đèn lồng cuối cùng
+Đỗ Thu
+110.000 ₫
+[image: images/cover7.jpg | alt: 'Bìa sách Học lập trình']
+### Học lập trình
+Hoàng Đức
+150.000 ₫
+[image: images/cover8.jpg | alt: 'Bìa sách Chín mươi bài thơ']
+### Chín mươi bài thơ
+Bùi Mai
+55.000 ₫
+## Bảng giá
+(table caption) Giá thu mua và giá bán theo tình trạng sách
+| Tình trạng | Mô tả | Giá thu mua | Giá bán
+| Như mới | Không vết bẩn, gáy thẳng | 40% giá bìa | 70% giá bìa
+| Tốt | Cũ nhẹ, không thiếu trang | 25% | 50%
+| Trung bình | Có ghi chú hoặc gấp trang | 10% | 30%
+| Đổi sách: mang hai cuốn còn tốt, nhận một cuốn miễn phí.
+## Câu hỏi thường gặp
+Q: Cửa hàng có mua giáo trình cũ không?
+Có, nếu giáo trình xuất bản trong năm năm gần đây. Bạn mang đến quầy từ thứ Ba đến thứ Sáu.
+Q: Tôi có thể giữ sách trước không?
+Bạn gọi điện cho cửa hàng, chúng tôi giữ sách trong ba ngày.
+Q: Tôi có thể đọc mà không mua không?
+Được. Bạn mang sách vào phòng đọc và đặt lại lên kệ khi ra về.
+
+============================================================
+VISIT US PAGE (visit.html)
+============================================================
+# Liên hệ
+## Gửi tin nhắn cho chúng tôi
+[label] Họ và tên *
+[label] Email *
+[label] Số điện thoại
+[label] Bạn cần
+  (option) hỏi về một cuốn sách
+  (option) bán sách cũ
+  (option) đặt chỗ phòng đọc
+[label] Nội dung *
+[label] Tôi đồng ý nhận phản hồi qua email.
+[button] Gửi tin nhắn
+## Giờ mở cửa
+| Thứ Hai | Nghỉ
+| Thứ Ba – Thứ Sáu | 8:00 – 21:00
+| Thứ Bảy – Chủ nhật | 8:00 – 22:00
+[image: images/corner.jpg | alt: 'Ghế bành và bàn nhỏ cạnh cửa sổ']
+(figure caption) Góc đọc sách trên tầng một.
+## Đường đến cửa hàng
+(address) 12 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh / Điện thoại: 028 3822 1234
+
+============================================================
+ROUND BUTTONS (bottom right, all pages)
+============================================================
+↑  link to the top of the page (aria-label: Lên đầu trang)
+☎  tel:+842838221234 (aria-label: Gọi cửa hàng)
+
+Map for the Visit us page (iframe src):
+https://www.openstreetmap.org/export/embed.html?bbox=106.700%2C10.771%2C106.706%2C10.776&layer=mapnik
