@@ -17,6 +17,7 @@ Lab practice repository for the Front-End Programming course. It keeps my lab wo
 | [Lab04-Excercise05](Lab04-Excercise05/) | CSS Exercise 5: content-box and border-box side by side, collapsing margins, inline and block elements, a scrolling box | Box model, box-sizing, margin collapse, display, overflow |
 | [Lab04-Excercise06](Lab04-Excercise06/) | CSS Exercise 6: a blog post styled for readability, with a web font, lists, a tip quote and related links | Typography, Google Fonts, line length, list styling |
 | [Lab05](Lab05/) | CSS layout and advanced features: thirteen small exercises, listed in [Lab05 exercises](#lab05-exercises) | Flexbox, Grid, modern selectors, theming, transitions |
+| [Lab06](Lab06/) | Three-page site for Hiệu sách Đèn Lồng, a second-hand bookshop (in Vietnamese): Home (banner, news, books of the month, guides, upcoming events), Books (new arrivals, buying and selling price table, FAQ) and Contact (message form, opening hours, reading-corner photo, map). The pages share a sticky top bar, a sticky sidebar menu and round "back to top" and "call" buttons. Target screenshots are in `targets/` | Grid page layout, Flexbox, CSS variables, `position: sticky` and `fixed`, `aspect-ratio`, `object-fit`, tables, `<details>`, form validation with `:user-invalid` |
 | [form-demo-class](form-demo-class/) | "Contact Us" form built in class | HTML forms, built-in validation |
 | [form-excercise](form-excercise/) | Student information form (in Vietnamese) | HTML forms, input patterns, form layout |
 
@@ -127,6 +128,14 @@ Front-End-Programming/
 │   ├── 11-scroll/
 │   ├── 12-flip/
 │   └── 13-portfolio/
+├── Lab06/
+│   ├── css/
+│   ├── images/
+│   ├── targets/
+│   ├── books.html
+│   ├── content.txt
+│   ├── index.html
+│   └── visit.html
 ├── form-demo-class/
 │   ├── index.html
 │   └── style.css
