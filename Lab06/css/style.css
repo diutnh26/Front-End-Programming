@@ -323,7 +323,9 @@ address {
 /* ---------- 10. Books ---------- */
 .book-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    /* tối đa 5 cột; màn hẹp tự giảm, mỗi cột không nhỏ hơn 180px */
+    grid-template-columns: repeat(auto-fill,
+        minmax(max(180px, (100% - 4 * var(--gap)) / 5), 1fr));
     gap: var(--gap);
 }
 
@@ -437,7 +439,11 @@ address {
     font-weight: 500;
 }
 
-.price-table tbody tr:nth-child(even) {
+.price-table tbody tr {
+    transition: background 0.2s;
+}
+
+.price-table tbody tr:hover {
     background: var(--pink-light);
 }
 
