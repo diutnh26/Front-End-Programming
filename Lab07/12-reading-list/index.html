@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 12: Practice: my reading list</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+<main class="wrap">
+  <h1>My reading list</h1>
+  <form id="book-form" class="card">
+    <label for="title">Title</label>
+    <input id="title" name="title" required>
+    <label for="author">Author</label>
+    <input id="author" name="author" required>
+    <label for="status">Status</label>
+    <select id="status" name="status">
+      <option value="want">Want to read</option>
+      <option value="reading">Reading</option>
+      <option value="done">Finished</option>
+    </select>
+    <p><button class="btn">Add book</button></p>
+  </form>
+  <div class="filters">
+    <button class="btn active" data-status="all">All</button>
+    <button class="btn" data-status="want">Want to read</button>
+    <button class="btn" data-status="reading">Reading</button>
+    <button class="btn" data-status="done">Finished</button>
+  </div>
+  <p id="count" class="status"></p>
+  <ul id="books" class="todos"></ul>
+</main>
+</body>
+</html>

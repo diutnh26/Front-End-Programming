@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 6: Events</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+<main class="wrap">
+  <section class="card" id="likes-card">
+    <h2>Likes</h2>
+    <button id="like" class="btn">♥ Like</button>
+    <span id="likes">0</span> likes
+  </section>
+  <section class="card" id="bio-card">
+    <h2>Short bio</h2>
+    <textarea id="bio" rows="3" maxlength="120"></textarea>
+    <p id="count" class="hint">0 / 120</p>
+  </section>
+  <section class="card" id="theme-card">
+    <h2>Theme</h2>
+    <button id="theme" class="btn">Dark mode</button>
+  </section>
+  <section class="card" id="help-card">
+    <h2>Help</h2>
+    <button id="help-btn" class="btn btn-outline">Show help</button>
+    <p id="help" class="help" hidden>Press Escape to hide this text.</p>
+  </section>
+</main>
+</body>
+</html>

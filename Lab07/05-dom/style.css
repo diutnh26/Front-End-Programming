@@ -1,0 +1,290 @@
+/* style.css – ready for you. You do not need to change this file. */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #1b2430;
+  background-color: #f6f8fb;
+}
+
+body.dark {
+  color: #e8eef5;
+  background-color: #0f1620;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1,
+h2 {
+  color: #1e3a5f;
+}
+
+body.dark h1,
+body.dark h2 {
+  color: #f2a541;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.console {
+  min-height: 96px;
+  margin: 0;
+  padding: 12px 16px;
+  border: 1px solid #dde3ea;
+  border-left: 4px solid #1e3a5f;
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+.console:empty::before {
+  content: "(nothing printed yet)";
+  color: #8a96a6;
+}
+
+.error-line {
+  color: #b3261e;
+}
+
+.card {
+  margin-bottom: 16px;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgb(27 36 48 / 0.15);
+}
+
+body.dark .card {
+  background-color: #1b2430;
+}
+
+.profile {
+  text-align: center;
+  border: 3px solid transparent;
+}
+
+.profile.highlight {
+  border-color: #f2a541;
+}
+
+.avatar {
+  border-radius: 50%;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: 2px solid #1e3a5f;
+  border-radius: 8px;
+  background-color: #1e3a5f;
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn-outline,
+.filters .btn {
+  background-color: transparent;
+  color: #1e3a5f;
+}
+
+.filters .btn.active {
+  background-color: #1e3a5f;
+  color: #ffffff;
+}
+
+body.dark .btn {
+  border-color: #f2a541;
+  background-color: #f2a541;
+  color: #1b2430;
+}
+
+.skills {
+  padding: 0;
+  list-style: none;
+}
+
+.pill {
+  display: inline-block;
+  margin: 4px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: #e8eef5;
+}
+
+textarea,
+input:not([type="checkbox"]),
+select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #8a96a6;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.hint {
+  margin: 4px 0 0;
+  color: #5b6675;
+}
+
+.hint.warn {
+  color: #b3261e;
+  font-weight: bold;
+}
+
+.help {
+  padding: 8px 12px;
+  border-left: 4px solid #f2a541;
+  background-color: #fff6e8;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+.skill-list {
+  padding: 0;
+  list-style: none;
+}
+
+.skill {
+  margin: 6px 0;
+  padding: 8px 12px;
+  border-left: 4px solid #6fa8dc;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.skill.good {
+  border-left-color: #2e7d32;
+}
+
+.skill small {
+  color: #5b6675;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.check label {
+  display: inline;
+  font-weight: normal;
+}
+
+.field-error {
+  display: block;
+  min-height: 1.2em;
+  color: #b3261e;
+  font-size: 0.875rem;
+}
+
+.checked :invalid {
+  border-color: #b3261e;
+  background-color: #fdecea;
+}
+
+.message {
+  font-weight: bold;
+}
+
+.summary {
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: #e6f4ea;
+}
+
+.todos {
+  padding: 0;
+  list-style: none;
+}
+
+.todos li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #dde3ea;
+}
+
+.todos li.done span {
+  color: #8a96a6;
+  text-decoration: line-through;
+}
+
+.todos .delete {
+  margin-left: auto;
+  border: none;
+  background: none;
+  color: #b3261e;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.status {
+  color: #5b6675;
+}
+
+.status.error {
+  color: #b3261e;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.project h3 {
+  margin: 0 0 4px;
+}
+
+.tag {
+  display: inline-block;
+  margin: 2px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: #e8eef5;
+  font-size: 0.8rem;
+}
+
+.choices {
+  display: grid;
+  gap: 8px;
+}
+
+.choices .btn {
+  text-align: left;
+}
+
+.choices .btn.right {
+  border-color: #2e7d32;
+  background-color: #2e7d32;
+}
+
+.choices .btn.wrong {
+  border-color: #b3261e;
+  background-color: #b3261e;
+}
+
+.progress {
+  color: #5b6675;
+}

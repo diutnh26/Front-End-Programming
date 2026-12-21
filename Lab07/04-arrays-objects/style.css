@@ -1,0 +1,407 @@
+/* style.css – ready for you. You do not need to change this file.
+   Styled with the rules used most across this repo (Lab03–Lab05):
+   olive / plum colours, "Century Gothic" font, line-height 1.5,
+   24px rounded boxes, 12px fields, pill buttons, 24px padding. */
+
+:root {
+  --bg: #f7f9f2;
+  --surface: #ffffff;
+  --text: #2a082a;
+  --muted: #6b546b;
+  --heading: #764d76;
+  --accent: #2c3912;
+  --accent-hover: #475c1e;
+  --on-accent: #ffffff;
+  --border: #6b8e23;
+  --ring: #c3d891;
+  --line: #dde8c4;
+  --tint: #eff5e0;
+  --good: #2e7d32;
+  --error: #b3261e;
+  --error-bg: #fdecea;
+}
+
+/* the dark theme from Lab05 */
+body.dark {
+  --bg: #161b0e;
+  --surface: #222a16;
+  --text: #f3fbe3;
+  --muted: #c9b3c9;
+  --heading: #dcb8dc;
+  --accent: #c3d891;
+  --accent-hover: #d4e4ab;
+  --on-accent: #1b230b;
+  --border: #8fb339;
+  --ring: #46571f;
+  --line: #3a4625;
+  --tint: #2c351c;
+  --good: #8fd694;
+  --error: #ff8a80;
+  --error-bg: #3b1d1b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Century Gothic", "Avenir", "Futura", sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--bg);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+h1,
+h2 {
+  color: var(--heading);
+}
+
+h1 {
+  font-size: 28px;
+  line-height: 1.2;
+  text-decoration: underline;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+a {
+  color: var(--accent);
+}
+
+code {
+  padding: 2px 6px;
+  border: 1px solid var(--ring);
+  border-radius: 4px;
+  background-color: var(--surface);
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.875rem;
+}
+
+:is(a, button, summary, input, select, textarea):focus-visible {
+  outline: 2px solid var(--heading);
+  outline-offset: 3px;
+}
+
+.console {
+  min-height: 96px;
+  margin: 0;
+  padding: 16px 24px;
+  border: 4px solid var(--border);
+  border-radius: 24px;
+  outline: 6px solid var(--ring);
+  background-color: var(--surface);
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+.console > div + div {
+  border-top: 1px dashed var(--line);
+}
+
+.console:empty::before {
+  content: "(nothing printed yet)";
+  font-style: italic;
+  color: var(--muted);
+}
+
+.error-line {
+  color: var(--error);
+  font-weight: bold;
+}
+
+.card {
+  margin-bottom: 16px;
+  padding: 24px;
+  border: 2px solid var(--border);
+  border-radius: 24px;
+  background-color: var(--surface);
+  box-shadow: 0 12px 24px rgb(0 0 0 / 0.1);
+}
+
+.profile {
+  text-align: center;
+  border: 4px solid var(--border);
+  transition: outline-color 0.3s;
+  outline: 6px solid transparent;
+}
+
+.profile.highlight {
+  outline-color: var(--ring);
+}
+
+.avatar {
+  border: 4px solid var(--heading);
+  border-radius: 50%;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid var(--accent);
+  border-radius: 24px;
+  background-color: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn:hover {
+  border-color: var(--accent-hover);
+  background-color: var(--accent-hover);
+}
+
+.btn-outline,
+.filters .btn {
+  background-color: transparent;
+  color: var(--accent);
+}
+
+.btn-outline:hover,
+.filters .btn:hover {
+  background-color: var(--tint);
+}
+
+.filters .btn.active {
+  background-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.skills {
+  padding: 0;
+  list-style: none;
+}
+
+.pill {
+  display: inline-block;
+  margin: 4px;
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background-color: var(--tint);
+}
+
+textarea,
+input:not([type="checkbox"]),
+select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  font: inherit;
+  color: var(--text);
+  background-color: var(--surface);
+}
+
+:is(textarea, input:not([type="checkbox"]), select):focus {
+  outline: none;
+  border-color: var(--heading);
+  box-shadow: 0 0 0 3px var(--ring);
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin: 0 4px 0 0;
+  border: 2px solid var(--border);
+  border-radius: 4px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+input[type="checkbox"]:checked {
+  border-color: var(--heading);
+  background-color: var(--heading);
+  box-shadow: inset 0 0 0 3px var(--surface); /* a ring inside */
+}
+
+.hint {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+.hint.warn {
+  color: var(--error);
+  font-weight: bold;
+}
+
+.help {
+  padding: 8px 12px;
+  border-left: 4px solid var(--heading);
+  border-radius: 0 12px 12px 0;
+  background-color: var(--tint);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-list {
+  padding: 0;
+  list-style: none;
+}
+
+.skill {
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-left: 4px solid var(--ring);
+  border-radius: 12px;
+  background-color: var(--surface);
+}
+
+.skill.good {
+  border-left-color: var(--good);
+}
+
+.skill small {
+  color: var(--muted);
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+label:has(+ :focus) {
+  color: var(--heading);
+}
+
+.check label {
+  display: inline;
+  font-weight: normal;
+}
+
+.field-error {
+  display: block;
+  min-height: 1.2em;
+  color: var(--error);
+  font-size: 0.875rem;
+}
+
+.checked :invalid {
+  border-color: var(--error);
+  background-color: var(--error-bg);
+}
+
+.message {
+  font-weight: bold;
+  color: var(--heading);
+}
+
+.summary {
+  padding: 12px 16px;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  background-color: var(--tint);
+}
+
+.todos {
+  padding: 0;
+  list-style: none;
+}
+
+.todos li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.todos li.done span {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.todos .delete {
+  margin-left: auto;
+  border: none;
+  background: none;
+  color: var(--error);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.status {
+  color: var(--muted);
+}
+
+.status.error {
+  color: var(--error);
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.project h3 {
+  margin: 0 0 4px;
+  color: var(--heading);
+}
+
+.tag {
+  display: inline-block;
+  margin: 2px;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background-color: var(--tint);
+  font-size: 0.8rem;
+}
+
+.choices {
+  display: grid;
+  gap: 8px;
+}
+
+.choices .btn {
+  text-align: left;
+}
+
+.choices .btn.right {
+  border-color: var(--good);
+  background-color: var(--good);
+}
+
+.choices .btn.wrong {
+  border-color: var(--error);
+  background-color: var(--error);
+}
+
+.progress {
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}

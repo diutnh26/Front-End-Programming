@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 7: Creating elements from data</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+<main class="wrap">
+  <h1>My skills</h1>
+  <div class="filters">
+    <button class="btn active" data-level="all">All</button>
+    <button class="btn" data-level="good">Good</button>
+    <button class="btn" data-level="learning">Learning</button>
+  </div>
+  <ul id="skill-list" class="skill-list"></ul>
+  <form id="add-form" class="row">
+    <input id="new-skill" placeholder="A new skill" aria-label="New skill">
+    <button class="btn">Add</button>
+  </form>
+</main>
+</body>
+</html>

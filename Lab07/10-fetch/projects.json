@@ -1,0 +1,6 @@
+[
+  { "title": "Portfolio", "year": 2025, "tags": ["HTML", "CSS"], "url": "#" },
+  { "title": "Weather now", "year": 2026, "tags": ["JavaScript", "API"], "url": "#" },
+  { "title": "To-do list", "year": 2026, "tags": ["JavaScript", "localStorage"], "url": "#" },
+  { "title": "Quiz game", "year": 2026, "tags": ["JavaScript", "Classes"], "url": "#" }
+]
