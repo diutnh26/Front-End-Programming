@@ -18,6 +18,7 @@ Lab practice repository for the Front-End Programming course. It keeps my lab wo
 | [Lab04-Excercise06](Lab04-Excercise06/) | CSS Exercise 6: a blog post styled for readability, with a web font, lists, a tip quote and related links | Typography, Google Fonts, line length, list styling |
 | [Lab05](Lab05/) | CSS layout and advanced features: thirteen small exercises, listed in [Lab05 exercises](#lab05-exercises) | Flexbox, Grid, modern selectors, theming, transitions |
 | [Lab06](Lab06/) | Three-page site for Hiệu sách Đèn Lồng, a second-hand bookshop (in Vietnamese): Home (banner, news, books of the month, guides, upcoming events), Books (new arrivals, buying and selling price table, FAQ) and Contact (message form, opening hours, reading-corner photo, map). The pages share a sticky top bar, a sticky sidebar menu and round "back to top" and "call" buttons. Target screenshots are in `targets/` | Grid page layout, Flexbox, CSS variables, `position: sticky` and `fixed`, `aspect-ratio`, `object-fit`, tables, `<details>`, form validation with `:user-invalid` |
+| [Lab07](Lab07/) | JavaScript, from first steps to a small app: twelve exercises, listed in [Lab07 exercises](#lab07-exercises) | JavaScript basics, DOM, events, forms, `localStorage`, `fetch`, modules |
 | [form-demo-class](form-demo-class/) | "Contact Us" form built in class | HTML forms, built-in validation |
 | [form-excercise](form-excercise/) | Student information form (in Vietnamese) | HTML forms, input patterns, form layout |
 
@@ -41,6 +42,25 @@ All thirteen exercises are completed. None of them use JavaScript: every interac
 | [12-flip](Lab05/12-flip/) | Contact card that flips over on hover or keyboard focus, with a pulsing badge | `perspective`, `transform-style: preserve-3d`, `backface-visibility`, `@keyframes` |
 | [13-portfolio](Lab05/13-portfolio/) | One-page portfolio: header menu with a dark mode switch, about section, project cards, FAQ and contact dialog | Combines exercises 01–12; respects `prefers-reduced-motion` |
 
+## Lab07 exercises
+
+All twelve exercises are completed in plain JavaScript, without any library. Exercises 01–04 print their results both in the browser Console and in a box on the page.
+
+| Exercise | Description | Practices |
+| --- | --- | --- |
+| [01-console](Lab07/01-console/) | First steps: printing values, variables and text | `console.log`, `const` and `let`, `typeof`, template literals, string methods |
+| [02-conditions](Lab07/02-conditions/) | Calculations, comparisons, a grade and a student discount | Arithmetic, `==` and `===`, `if`/`else`, `&&` and `\|\|`, ternary operator |
+| [03-functions](Lab07/03-functions/) | Greeting, price and VAT functions, a times table and a sum | Functions, default values, arrow functions, `for` and `while` loops |
+| [04-arrays-objects](Lab07/04-arrays-objects/) | Working with a list of skills and a list of projects | Arrays, objects, `map`, `filter`, `reduce`, `find`, destructuring, spread, `sort` |
+| [05-dom](Lab07/05-dom/) | Profile card filled in and styled by JavaScript | `querySelector`, `textContent`, `classList`, `style`, `setAttribute`, `innerHTML` |
+| [06-events](Lab07/06-events/) | Like counter, bio character counter, dark mode button and help text that closes with Escape | `addEventListener`, `click`, `input` and `keydown` events, `classList.toggle` |
+| [07-elements](Lab07/07-elements/) | Skill list drawn from an array: filter by level, add a skill, double-click to remove one | `createElement`, `append`, `data-*` attributes, `dataset` |
+| [08-forms](Lab07/08-forms/) | Study group sign-up form with a message under each field and a summary | `submit`, `preventDefault`, `FormData`, `checkValidity`, `validationMessage` |
+| [09-todo](Lab07/09-todo/) | To-do list that is still there after a page reload | `localStorage`, `JSON`, event delegation, `closest` and `matches` |
+| [10-fetch](Lab07/10-fetch/) | Project cards loaded from a JSON file, with loading and error messages | `fetch`, promises, `async`/`await`, `try`/`catch`/`finally` |
+| [11-modules](Lab07/11-modules/) | Three-question quiz with a score | `import` and `export`, classes, getters |
+| [12-reading-list](Lab07/12-reading-list/) | Reading list: add books, change their status, filter and delete them | Combines data rendering, forms, `localStorage` and `fetch` |
+
 ## Course topics
 
 - Semantic HTML
@@ -49,6 +69,10 @@ All thirteen exercises are completed. None of them use JavaScript: every interac
 - JavaScript
 - Bootstrap 5
 - Deployment with Vercel
+
+## Claude Code skill
+
+[avatar-skill](.claude/skills/avatar-skill/) is a project skill for Claude Code. It holds the shared look of the Lab07 pages (stylesheet, profile card markup and placeholder avatar) so that new pages can be built in the same style.
 
 ## Getting started
 
@@ -65,12 +89,17 @@ The projects are static pages, so there is nothing to install or build.
 
 If you use VS Code, the Live Server extension reloads the page automatically as you edit.
 
+Exercises 10, 11 and 12 of Lab07 load JSON files or JavaScript modules, which browsers block when a page is opened directly from disk. Open them through a local server such as Live Server.
+
 Lab05 uses recent HTML and CSS features, so view it in an up-to-date browser such as Chrome or Edge.
 
 ## Project structure
 
 ```text
 Front-End-Programming/
+├── .claude/
+│   └── skills/
+│       └── avatar-skill/
 ├── Lab01/
 │   ├── css/
 │   ├── images/
@@ -136,6 +165,19 @@ Front-End-Programming/
 │   ├── content.txt
 │   ├── index.html
 │   └── visit.html
+├── Lab07/
+│   ├── 01-console/
+│   ├── 02-conditions/
+│   ├── 03-functions/
+│   ├── 04-arrays-objects/
+│   ├── 05-dom/
+│   ├── 06-events/
+│   ├── 07-elements/
+│   ├── 08-forms/
+│   ├── 09-todo/
+│   ├── 10-fetch/
+│   ├── 11-modules/
+│   └── 12-reading-list/
 ├── form-demo-class/
 │   ├── index.html
 │   └── style.css

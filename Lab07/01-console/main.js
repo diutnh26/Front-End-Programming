@@ -16,7 +16,7 @@ console.log(fullName, age);
 
 //   Step 2  Variables with const and let
 age = 21;
-console.log("Next year:, age");
+console.log("Next year:", age);
 
 //   Step 3  Types and typeof
 console.log(typeof fullName, typeof age, typeof true); 
@@ -28,7 +28,7 @@ console.log(`Hi, I am ${fullName} and I am ${age} years old.`);
 //Step 5: String properties and methods
 console.log(fullName.length); 
 console.log(fullName.toUpperCase()); 
-console.log(fullName.includes("Anh"), name.slice(0, 4)); 
+console.log(fullName.includes("Anh"), fullName.slice(0, 4)); 
 
 //Step 6: Reading an error + Step 7: Fixing the error
 let city = "Saigon"; 
